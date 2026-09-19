@@ -269,7 +269,7 @@ class _WritingPracticeScreenState extends State<WritingPracticeScreen> {
       _correctCount = preferences.getInt(LearningStatsKeys.writingCorrect) ?? 0;
       _wrongIds =
           preferences
-              .getStringList(LearningStatsKeys.writingWrongIds)
+              .getStringList(LearningStatsKeys.writingWrongIdsV2)
               ?.toSet() ??
           <String>{};
     });
@@ -280,7 +280,7 @@ class _WritingPracticeScreenState extends State<WritingPracticeScreen> {
     await preferences.setInt(LearningStatsKeys.writingTotal, _totalCount);
     await preferences.setInt(LearningStatsKeys.writingCorrect, _correctCount);
     await preferences.setStringList(
-      LearningStatsKeys.writingWrongIds,
+      LearningStatsKeys.writingWrongIdsV2,
       _wrongIds.toList()..sort(),
     );
   }
@@ -304,7 +304,7 @@ class _WritingPracticeScreenState extends State<WritingPracticeScreen> {
     final preferences = await SharedPreferences.getInstance();
     await preferences.remove(LearningStatsKeys.writingTotal);
     await preferences.remove(LearningStatsKeys.writingCorrect);
-    await preferences.remove(LearningStatsKeys.writingWrongIds);
+    await preferences.remove(LearningStatsKeys.writingWrongIdsV2);
     widget.onPracticeResultChanged?.call();
   }
 

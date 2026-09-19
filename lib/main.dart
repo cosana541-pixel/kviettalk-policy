@@ -3,11 +3,17 @@ import 'package:provider/provider.dart';
 
 import 'data/app_state.dart';
 import 'screens/home_screen.dart';
+import 'services/ad_service.dart';
 import 'services/favorite_service.dart';
 import 'services/tts_service.dart';
+import 'services/word_id_migration_service.dart';
 import 'services/word_repository.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final words = await WordRepository().loadWords();
+  await const WordIdMigrationService().migrate(words);
+  await AdService.initialize();
   runApp(const KVietTalkApp());
 }
 

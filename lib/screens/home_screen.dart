@@ -6,6 +6,7 @@ import '../data/app_state.dart';
 import '../utils/learning_progress_tracker.dart';
 import '../utils/learning_stats_keys.dart';
 import '../utils/learning_direction.dart';
+import '../widgets/home_banner_ad.dart';
 import '../widgets/illustration_placeholder.dart';
 import 'conversation_screen.dart';
 import 'favorites_screen.dart';
@@ -94,32 +95,48 @@ class _HomeScreenState extends State<HomeScreen> {
               : screens[_selectedIndex],
         ),
       ),
-      bottomNavigationBar: NavigationBarTheme(
-        data: NavigationBarThemeData(
-          iconTheme: WidgetStateProperty.resolveWith((states) {
-            final isSelected = states.contains(WidgetState.selected);
-            return IconThemeData(size: isSelected ? 25 : 23);
-          }),
-          labelTextStyle: WidgetStateProperty.resolveWith((states) {
-            final isSelected = states.contains(WidgetState.selected);
-            return TextStyle(
-              fontSize: isSelected ? 12 : 11,
-              fontWeight: isSelected ? FontWeight.w700 : FontWeight.w600,
-            );
-          }),
-        ),
-        child: NavigationBar(
-          labelBehavior: NavigationDestinationLabelBehavior.onlyShowSelected,
-          selectedIndex: _selectedIndex,
-          onDestinationSelected: _selectTab,
-          destinations: const [
-            NavigationDestination(icon: Icon(Icons.home), label: 'Home'),
-            NavigationDestination(icon: Icon(Icons.list), label: 'Từ vựng'),
-            NavigationDestination(icon: Icon(Icons.forum), label: 'Hội thoại'),
-            NavigationDestination(icon: Icon(Icons.replay), label: 'Ôn tập'),
-            NavigationDestination(icon: Icon(Icons.more_horiz), label: 'Thêm'),
-          ],
-        ),
+      bottomNavigationBar: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (_selectedIndex == 0) const HomeBannerAd(),
+          NavigationBarTheme(
+            data: NavigationBarThemeData(
+              iconTheme: WidgetStateProperty.resolveWith((states) {
+                final isSelected = states.contains(WidgetState.selected);
+                return IconThemeData(size: isSelected ? 25 : 23);
+              }),
+              labelTextStyle: WidgetStateProperty.resolveWith((states) {
+                final isSelected = states.contains(WidgetState.selected);
+                return TextStyle(
+                  fontSize: isSelected ? 12 : 11,
+                  fontWeight: isSelected ? FontWeight.w700 : FontWeight.w600,
+                );
+              }),
+            ),
+            child: NavigationBar(
+              labelBehavior:
+                  NavigationDestinationLabelBehavior.onlyShowSelected,
+              selectedIndex: _selectedIndex,
+              onDestinationSelected: _selectTab,
+              destinations: const [
+                NavigationDestination(icon: Icon(Icons.home), label: 'Home'),
+                NavigationDestination(icon: Icon(Icons.list), label: 'Từ vựng'),
+                NavigationDestination(
+                  icon: Icon(Icons.forum),
+                  label: 'Hội thoại',
+                ),
+                NavigationDestination(
+                  icon: Icon(Icons.replay),
+                  label: 'Ôn tập',
+                ),
+                NavigationDestination(
+                  icon: Icon(Icons.more_horiz),
+                  label: 'Thêm',
+                ),
+              ],
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -202,10 +219,12 @@ class _HomeScreenState extends State<HomeScreen> {
       _streakCount = progress.streakCount;
       _dailyGoal = progress.dailyGoal;
       _wrongQuizCount =
-          preferences.getStringList(LearningStatsKeys.quizWrongIds)?.length ??
+          preferences.getStringList(LearningStatsKeys.quizWrongIdsV2)?.length ??
           0;
       _recentWordCount =
-          preferences.getStringList(LearningStatsKeys.recentWordIds)?.length ??
+          preferences
+              .getStringList(LearningStatsKeys.recentWordIdsV2)
+              ?.length ??
           0;
     });
   }

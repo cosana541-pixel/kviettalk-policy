@@ -207,6 +207,7 @@ class _TestWordRepository extends WordRepository {
   Future<List<Word>> loadWords() async {
     return const [
       Word(
+        id: 'test.word.water',
         korean: '물',
         vietnamese: 'Nước',
         koreanPronunciation: '물',
@@ -215,6 +216,7 @@ class _TestWordRepository extends WordRepository {
         imagePath: 'test/1.png',
       ),
       Word(
+        id: 'test.word.rice',
         korean: '밥',
         vietnamese: 'Cơm',
         koreanPronunciation: '밥',
@@ -223,6 +225,7 @@ class _TestWordRepository extends WordRepository {
         imagePath: 'test/2.png',
       ),
       Word(
+        id: 'test.word.home',
         korean: '집',
         vietnamese: 'Nhà',
         koreanPronunciation: '집',
@@ -231,6 +234,7 @@ class _TestWordRepository extends WordRepository {
         imagePath: 'test/3.png',
       ),
       Word(
+        id: 'test.word.tea',
         korean: '차',
         vietnamese: 'Trà',
         koreanPronunciation: '차',

@@ -11,30 +11,31 @@ class ReviewRepository {
   List<Word> wrongQuizWords(List<Word> words) {
     return _wordsByIds(
       words,
-      preferences.getStringList(LearningStatsKeys.quizWrongIds),
+      preferences.getStringList(LearningStatsKeys.quizWrongIdsV2),
     );
   }
 
   List<Word> recentWords(List<Word> words) {
     return _wordsByIds(
       words,
-      preferences.getStringList(LearningStatsKeys.recentWordIds),
+      preferences.getStringList(LearningStatsKeys.recentWordIdsV2),
     );
   }
 
   Future<void> addWrongQuizWord(Word word) async {
-    await _saveWordId(LearningStatsKeys.quizWrongIds, word.id, limit: 30);
+    await _saveWordId(LearningStatsKeys.quizWrongIdsV2, word.id, limit: 30);
   }
 
   Future<void> removeWrongQuizWord(Word word) async {
     final ids =
-        preferences.getStringList(LearningStatsKeys.quizWrongIds) ?? <String>[];
+        preferences.getStringList(LearningStatsKeys.quizWrongIdsV2) ??
+        <String>[];
     ids.remove(word.id);
-    await preferences.setStringList(LearningStatsKeys.quizWrongIds, ids);
+    await preferences.setStringList(LearningStatsKeys.quizWrongIdsV2, ids);
   }
 
   Future<void> addRecentWord(Word word) async {
-    await _saveWordId(LearningStatsKeys.recentWordIds, word.id, limit: 20);
+    await _saveWordId(LearningStatsKeys.recentWordIdsV2, word.id, limit: 20);
   }
 
   Future<void> _saveWordId(String key, String id, {required int limit}) async {

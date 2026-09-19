@@ -9,10 +9,37 @@ import '../models/word.dart';
 class WordRepository {
   Future<List<Word>> loadWords() async {
     final jsonString = await rootBundle.loadString('assets/data/words.json');
-    final List<dynamic> jsonList = jsonDecode(jsonString) as List<dynamic>;
+    return parseWords(jsonString);
+  }
 
-    return jsonList
-        .map((item) => Word.fromJson(item as Map<String, dynamic>))
-        .toList();
+  List<Word> parseWords(String jsonString) {
+    final decoded = jsonDecode(jsonString);
+    if (decoded is! List<dynamic>) {
+      throw const FormatException('Word data must be a JSON array.');
+    }
+
+    final ids = <String>{};
+    final words = <Word>[];
+
+    for (var index = 0; index < decoded.length; index++) {
+      final item = decoded[index];
+      if (item is! Map<String, dynamic>) {
+        throw FormatException('Word at index $index must be a JSON object.');
+      }
+
+      final id = item['id'];
+      if (id is! String || id.trim().isEmpty) {
+        throw FormatException(
+          'Word at index $index is missing a non-empty string id.',
+        );
+      }
+      if (!ids.add(id)) {
+        throw FormatException('Duplicate word id "$id" at index $index.');
+      }
+
+      words.add(Word.fromJson(item));
+    }
+
+    return words;
   }
 }

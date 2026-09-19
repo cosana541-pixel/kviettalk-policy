@@ -3,6 +3,7 @@ import '../utils/learning_direction.dart';
 // JSON 한 항목을 Dart 객체로 바꿔서 앱 전체에서 사용합니다.
 class Word {
   const Word({
+    required this.id,
     required this.korean,
     required this.vietnamese,
     required this.koreanPronunciation,
@@ -13,6 +14,7 @@ class Word {
     this.imagePath,
   }) : _categories = categories;
 
+  final String id;
   final String korean;
   final String vietnamese;
   final String koreanPronunciation;
@@ -50,13 +52,11 @@ class Word {
     return resolvedImagePath?.trim().isNotEmpty ?? false;
   }
 
-  // 즐겨찾기 저장용 고유 값입니다. 서버가 없으므로 두 언어 값을 조합합니다.
-  String get id => '$korean|$vietnamese';
-
   factory Word.fromJson(Map<String, dynamic> json) {
     final categoriesJson = json['categories'] as List<dynamic>?;
 
     return Word(
+      id: json['id'] as String,
       korean: json['korean'] as String,
       vietnamese: json['vietnamese'] as String,
       koreanPronunciation: json['koreanPronunciation'] as String,

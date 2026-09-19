@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -19,6 +21,7 @@ import 'package:korean_vietnamese_app/utils/word_search.dart';
 void main() {
   test('Word availability supports current and legacy image fields', () {
     const currentImageWord = Word(
+      id: 'test.word.current-image',
       korean: '물',
       vietnamese: 'Nước',
       koreanPronunciation: '물',
@@ -27,6 +30,7 @@ void main() {
       imagePath: 'assets/images/drink/drink_001.png',
     );
     const legacyImageWord = Word(
+      id: 'test.word.legacy-image',
       korean: '쌀국수',
       vietnamese: 'Phở',
       koreanPronunciation: '쌀국수',
@@ -35,6 +39,7 @@ void main() {
       image: 'assets/images/words/pho.png',
     );
     const unavailableWord = Word(
+      id: 'test.word.unavailable',
       korean: '숨김',
       vietnamese: 'Ẩn',
       koreanPronunciation: '숨김',
@@ -49,6 +54,7 @@ void main() {
 
   test('Word supports legacy, two-category, and three-category data', () {
     final legacyWord = Word.fromJson(const <String, dynamic>{
+      'id': 'test.word.legacy-category',
       'korean': '물',
       'vietnamese': 'Nước',
       'koreanPronunciation': '물',
@@ -56,6 +62,7 @@ void main() {
       'category': '음료',
     });
     final twoCategoryWord = Word.fromJson(const <String, dynamic>{
+      'id': 'test.word.two-category',
       'korean': '김치',
       'vietnamese': 'Kim chi',
       'koreanPronunciation': '김치',
@@ -64,6 +71,7 @@ void main() {
       'categories': <String>['음식', '한국생활'],
     });
     const threeCategoryWord = Word(
+      id: 'test.word.three-category',
       korean: '엘리베이터',
       vietnamese: 'Thang máy',
       koreanPronunciation: '엘리베이터',
@@ -73,6 +81,7 @@ void main() {
     );
 
     final emptyCategoriesWord = Word.fromJson(const <String, dynamic>{
+      'id': 'test.word.empty-categories',
       'korean': '물',
       'vietnamese': 'Nước',
       'koreanPronunciation': '물',
@@ -81,6 +90,7 @@ void main() {
       'categories': <String>[],
     });
     final duplicateCategoriesWord = Word.fromJson(const <String, dynamic>{
+      'id': 'test.word.duplicate-categories',
       'korean': '김치',
       'vietnamese': 'Kim chi',
       'koreanPronunciation': '김치',
@@ -89,6 +99,7 @@ void main() {
       'categories': <String>['음식', '한국생활', '음식'],
     });
     final missingLegacyCategoryWord = Word.fromJson(const <String, dynamic>{
+      'id': 'test.word.missing-primary-category',
       'korean': '김치',
       'vietnamese': 'Kim chi',
       'koreanPronunciation': '김치',
@@ -125,20 +136,20 @@ void main() {
     final assetManifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     final assetPaths = assetManifest.listAssets().toSet();
 
-    expect(words, hasLength(2115));
-    expect(availableWords, hasLength(1260));
-    expect(words.length - availableWords.length, 855);
+    expect(words, hasLength(2066));
+    expect(availableWords, hasLength(1243));
+    expect(words.length - availableWords.length, 823);
     final multiCategoryWords = words
         .where((word) => word.categories.length > 1)
         .toList();
-    expect(multiCategoryWords, hasLength(67));
+    expect(multiCategoryWords, hasLength(115));
     expect(
       multiCategoryWords.where((word) => word.categories.length == 2),
-      hasLength(65),
+      hasLength(112),
     );
     expect(
       multiCategoryWords.where((word) => word.categories.length >= 3),
-      hasLength(2),
+      hasLength(3),
     );
 
     final imageBackedLearningKeys = availableWords
@@ -207,6 +218,7 @@ void main() {
 
   test('AppState exposes every category of a multi-category word', () async {
     const multiCategoryWord = Word(
+      id: 'test.word.multi-category',
       korean: '김치',
       vietnamese: 'Kim chi',
       koreanPronunciation: '김치',
@@ -228,6 +240,7 @@ void main() {
 
   test('AppState exposes only words available for learning', () async {
     const visibleWord = Word(
+      id: 'test.word.visible',
       korean: '쌀국수',
       vietnamese: 'Phở',
       koreanPronunciation: '쌀국수',
@@ -236,6 +249,7 @@ void main() {
       image: 'assets/images/words/pho.png',
     );
     const hiddenWord = Word(
+      id: 'test.word.hidden',
       korean: '숨김',
       vietnamese: 'Ẩn',
       koreanPronunciation: '숨김',
@@ -328,6 +342,7 @@ void main() {
       wordRepository: _FakeWordRepository(
         words: const [
           Word(
+            id: 'test.quiz.water',
             korean: '물',
             vietnamese: 'Nước',
             koreanPronunciation: '물',
@@ -336,6 +351,7 @@ void main() {
             imagePath: 'assets/images/words/water.png',
           ),
           Word(
+            id: 'test.quiz.rice',
             korean: '밥',
             vietnamese: 'Cơm',
             koreanPronunciation: '밥',
@@ -344,6 +360,7 @@ void main() {
             imagePath: 'assets/images/words/rice.png',
           ),
           Word(
+            id: 'test.quiz.coffee',
             korean: '커피',
             vietnamese: 'Cà phê',
             koreanPronunciation: '커피',
@@ -352,6 +369,7 @@ void main() {
             imagePath: 'assets/images/words/coffee.png',
           ),
           Word(
+            id: 'test.quiz.tea',
             korean: '차',
             vietnamese: 'Trà',
             koreanPronunciation: '차',
@@ -389,6 +407,142 @@ void main() {
     expect(preferences.getInt(LearningStatsKeys.todayCount), 1);
     expect(preferences.getInt(LearningStatsKeys.streakCount), 1);
   });
+
+  test(
+    'Quiz rounds skip blank fields without mutating multi-category words',
+    () {
+      const blankQuestion = Word(
+        id: 'test.quiz.blank',
+        korean: '관제탑',
+        vietnamese: '',
+        koreanPronunciation: '관제탑',
+        vietnamesePronunciation: '',
+        category: '공항',
+        categories: <String>['공항', '교통'],
+        imagePath: 'assets/images/traffic/traffic_059.webp',
+      );
+      const kimchi = Word(
+        id: 'test.quiz.kimchi',
+        korean: '김치',
+        vietnamese: 'Kim chi',
+        koreanPronunciation: '김치',
+        vietnamesePronunciation: '',
+        category: '한국생활',
+        categories: <String>['음식', '한국생활'],
+        imagePath: 'assets/images/food/food_002.png',
+      );
+      const elevator = Word(
+        id: 'test.quiz.elevator',
+        korean: '엘리베이터',
+        vietnamese: 'Thang máy',
+        koreanPronunciation: '엘리베이터',
+        vietnamesePronunciation: '',
+        category: '호텔',
+        categories: <String>['호텔', '한국생활', '회사'],
+        imagePath: 'assets/images/hotel/hotel_018.png',
+      );
+      const hallway = Word(
+        id: 'test.quiz.hallway',
+        korean: '복도',
+        vietnamese: 'Hành lang',
+        koreanPronunciation: '복도',
+        vietnamesePronunciation: '',
+        category: '호텔',
+        categories: <String>['호텔', '회사', '장소'],
+        imagePath: 'assets/images/place/place_018.png',
+      );
+      const water = Word(
+        id: 'test.quiz.water-option',
+        korean: '물',
+        vietnamese: 'Nước',
+        koreanPronunciation: '물',
+        vietnamesePronunciation: '',
+        category: '음료',
+        imagePath: 'assets/images/drink/drink_001.png',
+      );
+      const rice = Word(
+        id: 'test.quiz.rice-option',
+        korean: '밥',
+        vietnamese: 'Cơm',
+        koreanPronunciation: '밥',
+        vietnamesePronunciation: '',
+        category: '음식',
+        imagePath: 'assets/images/food/food_001.png',
+      );
+      const sourceWords = <Word>[
+        blankQuestion,
+        kimchi,
+        elevator,
+        hallway,
+        water,
+        rice,
+      ];
+      final originalWords = List<Word>.of(sourceWords);
+      final generator = QuizQuestionGenerator(random: _ZeroRandom());
+
+      final twoCategoryRound = generator.createRound(
+        sourceWords,
+        LearningDirection.vietnameseToKorean,
+      );
+      expect(twoCategoryRound, isNotNull);
+      expect(twoCategoryRound!.question, same(kimchi));
+
+      final threeCategoryWords = <Word>[
+        blankQuestion,
+        elevator,
+        hallway,
+        water,
+        rice,
+        kimchi,
+      ];
+      final threeCategoryRound = generator.createRound(
+        threeCategoryWords,
+        LearningDirection.vietnameseToKorean,
+      );
+      expect(threeCategoryRound, isNotNull);
+      expect(threeCategoryRound!.question, same(elevator));
+
+      for (var index = 0; index < 20; index++) {
+        final rotatedWords = <Word>[
+          blankQuestion,
+          ...sourceWords.skip(1 + (index % 5)),
+          ...sourceWords.skip(1).take(index % 5),
+        ];
+        final round = generator.createRound(
+          rotatedWords,
+          LearningDirection.vietnameseToKorean,
+        );
+
+        expect(round, isNotNull);
+        expect(
+          round!.question.questionText(LearningDirection.vietnameseToKorean),
+          isNot(isEmpty),
+        );
+        final answers = round.options
+            .map(
+              (word) => word.answerText(LearningDirection.vietnameseToKorean),
+            )
+            .toList();
+        expect(answers, hasLength(4));
+        expect(answers.every((answer) => answer.trim().isNotEmpty), isTrue);
+        expect(answers.toSet(), hasLength(4));
+        expect(round.options, isNot(contains(blankQuestion)));
+      }
+
+      expect(sourceWords, orderedEquals(originalWords));
+    },
+  );
+}
+
+class _ZeroRandom implements Random {
+  @override
+  bool nextBool() => false;
+
+  @override
+  double nextDouble() => 0;
+
+  @override
+  int nextInt(int max) => 0;
 }
 
 class _FakeWordRepository extends WordRepository {
@@ -398,6 +552,7 @@ class _FakeWordRepository extends WordRepository {
 
   static const List<Word> _defaultWords = [
     Word(
+      id: 'test.word.default',
       korean: '안녕하세요',
       vietnamese: 'Xin chào',
       koreanPronunciation: '안녕하세요',
