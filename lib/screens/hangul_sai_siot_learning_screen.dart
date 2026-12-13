@@ -58,8 +58,9 @@ class _HangulSaiSiotLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('사이시옷 · Phát âm 사이시옷')),
+      appBar: AppBar(title: const Text('Phát âm 사이시옷')),
       body: SafeArea(
+        minimum: const EdgeInsets.only(top: 24),
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
           children: [
@@ -71,7 +72,7 @@ class _HangulSaiSiotLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '글자 ㅅ보다 실제 소리 변화에 집중해요',
+                      'Tập trung vào biến đổi âm thực tế hơn chữ ㅅ',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
@@ -79,15 +80,7 @@ class _HangulSaiSiotLearningScreenState
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      '사이시옷은 글자 그대로 항상 [ㅅ]으로 발음되지 않습니다. '
-                      '뒤 자음이 된소리가 되거나 [ㄴ], [ㄴㄴ] 소리가 나타날 수 있습니다.',
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onPrimaryContainer,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      '사이시옷 không phải lúc nào cũng được đọc thành [ㅅ]. '
+                      'Thuật ngữ 사이시옷 không phải lúc nào cũng được đọc thành [ㅅ]. '
                       'Tùy âm đứng sau, phụ âm có thể được đọc căng hoặc xuất hiện âm [ㄴ], [ㄴㄴ].',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onPrimaryContainer,
@@ -101,19 +94,19 @@ class _HangulSaiSiotLearningScreenState
             const _RuleCard(
               key: Key('sai-siot-rule-tensification'),
               number: '1',
-              title: '뒤 자음이 된소리가 돼요',
+              title: 'Phụ âm sau được đọc căng',
               korean:
                   'ㄱ, ㄷ, ㅂ, ㅅ, ㅈ 앞에서는 사이시옷을 발음하지 않고 뒤 자음만 된소리로 읽는 것이 원칙입니다. '
                   '사이시옷을 받침 [ㄷ]으로 읽는 발음도 허용됩니다.',
               vietnamese:
-                  'Trước ㄱ, ㄷ, ㅂ, ㅅ, ㅈ, cách đọc chính là không phát âm riêng 사이시옷 '
+                  'Trước ㄱ, ㄷ, ㅂ, ㅅ, ㅈ, cách đọc chính là không đọc riêng 사이시옷 '
                   'mà đọc căng phụ âm đứng sau. Cách đọc 사이시옷 thành âm cuối [ㄷ] cũng được chấp nhận.',
             ),
             const SizedBox(height: 10),
             const _RuleCard(
               key: Key('sai-siot-rule-n-before-n-m'),
               number: '2',
-              title: 'ㄴ이나 ㅁ 앞에서는 [ㄴ]으로 읽어요',
+              title: 'Đọc thành [ㄴ] trước ㄴ hoặc ㅁ',
               korean:
                   '사이시옷 뒤에 ㄴ이나 ㅁ이 오면 사이시옷은 [ㄴ]으로 발음됩니다. '
                   '콧날은 [콛날]을 거쳐 [콘날]로 소리 납니다.',
@@ -125,7 +118,7 @@ class _HangulSaiSiotLearningScreenState
             const _RuleCard(
               key: Key('sai-siot-rule-double-n'),
               number: '3',
-              title: '‘이’ 음 앞에서는 [ㄴㄴ]이 들려요',
+              title: 'Nghe hai âm [ㄴㄴ] trước âm 이',
               korean:
                   '사이시옷 뒤에 이 또는 반모음 ㅣ 소리가 결합하면 [ㄴㄴ]으로 발음합니다. '
                   '깻잎 [깬닙], 나뭇잎 [나문닙]처럼 여러 소리 변화가 최종 발음에 함께 나타납니다.',
@@ -135,14 +128,13 @@ class _HangulSaiSiotLearningScreenState
             ),
             const SizedBox(height: 18),
             Text(
-              '표준 발음 예시 · Ví dụ phát âm chuẩn',
+              'Ví dụ phát âm chuẩn',
               style: Theme.of(
                 context,
               ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
-              '스피커를 눌러 원칙 발음을 들어 보세요. / '
               'Nhấn loa để nghe cách phát âm chính.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: colorScheme.onSurfaceVariant,
@@ -169,7 +161,7 @@ class _HangulSaiSiotLearningScreenState
                 ),
               ),
               icon: const Icon(Icons.quiz),
-              label: const Text('사이시옷 퀴즈 시작 · Bắt đầu quiz'),
+              label: const Text('Bắt đầu quiz'),
             ),
           ],
         ),
@@ -208,11 +200,6 @@ class _RuleCard extends StatelessWidget {
                 color: colorScheme.onTertiaryContainer,
                 fontWeight: FontWeight.bold,
               ),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              korean,
-              style: TextStyle(color: colorScheme.onTertiaryContainer),
             ),
             const SizedBox(height: 6),
             Text(
@@ -260,7 +247,7 @@ class _SaiSiotExampleCard extends StatelessWidget {
                 ),
                 IconButton(
                   key: ValueKey('sai-siot-audio-${example.displayWord}'),
-                  tooltip: '듣기 · Nghe ${example.displayWord}',
+                  tooltip: 'Nghe ${example.displayWord}',
                   onPressed: isPlaying ? null : () => onPlay(example),
                   icon: Icon(
                     isPlaying ? Icons.graphic_eq : Icons.volume_up_outlined,
@@ -280,7 +267,7 @@ class _SaiSiotExampleCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    '원칙 발음 · Cách đọc chính',
+                    'Cách đọc chính',
                     style: Theme.of(context).textTheme.labelMedium?.copyWith(
                       color: colorScheme.onSecondaryContainer,
                     ),
@@ -298,7 +285,7 @@ class _SaiSiotExampleCard extends StatelessWidget {
                   if (example.allowedPronunciation case final allowed?) ...[
                     const SizedBox(height: 5),
                     Text(
-                      '허용 발음 · Cách đọc được chấp nhận: [$allowed]',
+                      'Cách đọc được chấp nhận: [$allowed]',
                       key: ValueKey(
                         'sai-siot-allowed-${example.displayWord}',
                       ),
@@ -310,7 +297,7 @@ class _SaiSiotExampleCard extends StatelessWidget {
                   ],
                   const SizedBox(height: 5),
                   Text(
-                    '학습자 표시 · Cách đọc dễ nhìn: [${example.learnerPronunciation}]',
+                    'Cách đọc dễ nhìn: [${example.learnerPronunciation}]',
                     style: TextStyle(color: colorScheme.onSecondaryContainer),
                   ),
                 ],
@@ -333,8 +320,6 @@ class _SaiSiotExampleCard extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 10),
-            Text(example.koreanExplanation),
-            const SizedBox(height: 4),
             Text(example.vietnameseExplanation),
           ],
         ),

@@ -77,7 +77,7 @@ void main() {
           question.options.where((option) => option == question.correctAnswer),
           hasLength(1),
         );
-        expect(question.explanation, contains('/'));
+        expect(question.explanation, isNot(contains(' / ')));
         correctPositions[question.options.indexOf(question.correctAnswer)]++;
       }
       expect(correctPositions, const [2, 2, 2, 2]);
@@ -102,7 +102,7 @@ void main() {
       scrollable: find.byType(Scrollable).first,
     );
     expect(find.byKey(const Key('liaison-course')), findsOneWidget);
-    expect(find.text('구개음화 · Biến âm vòm miệng'), findsOneWidget);
+    expect(find.text('Biến âm vòm miệng'), findsOneWidget);
     expect(find.text('ㄷ → ㅈ · ㅌ → ㅊ · Nghe phát âm · Quiz'), findsOneWidget);
     expect(
       tester.getTopLeft(find.byKey(const Key('liaison-course'))).dy,
@@ -136,7 +136,6 @@ void main() {
       ),
     );
 
-    expect(find.textContaining('항상 구개음화되는 것은 아닙니다'), findsOneWidget);
     expect(find.textContaining('Không phải mọi chữ viết'), findsOneWidget);
     final firstAudio = find.byKey(const ValueKey('palatalization-audio-굳이'));
     await tester.scrollUntilVisible(
@@ -212,7 +211,7 @@ void main() {
     await tester.tap(find.byKey(const Key('back-to-palatalization-learning')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('start-palatalization-quiz')), findsOneWidget);
-    expect(find.text('구개음화 · Biến âm vòm miệng'), findsOneWidget);
+    expect(find.text('Biến âm vòm miệng'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

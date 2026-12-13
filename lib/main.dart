@@ -1,19 +1,30 @@
+import 'package:flutter/foundation.dart' show debugPrint, kDebugMode;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import 'data/app_state.dart';
 import 'screens/home_screen.dart';
-import 'services/ad_service.dart';
 import 'services/favorite_service.dart';
 import 'services/tts_service.dart';
 import 'services/word_id_migration_service.dart';
 import 'services/word_repository.dart';
 
 Future<void> main() async {
+  const traceStartup = kDebugMode && bool.fromEnvironment('KV_STARTUP_TIMING');
+  final timing = traceStartup ? (Stopwatch()..start()) : null;
   WidgetsFlutterBinding.ensureInitialized();
   final words = await WordRepository().loadWords();
+  final wordsLoadedMs = timing?.elapsedMilliseconds;
   await const WordIdMigrationService().migrate(words);
-  await AdService.initialize();
+  if (timing != null) {
+    final migrationMs = timing.elapsedMilliseconds - wordsLoadedMs!;
+    debugPrint(
+      'KV startup wordsReadyMs=$wordsLoadedMs migrationMs=$migrationMs',
+    );
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      debugPrint('KV startup firstFrameMs=${timing.elapsedMilliseconds}');
+    });
+  }
   runApp(const KVietTalkApp());
 }
 

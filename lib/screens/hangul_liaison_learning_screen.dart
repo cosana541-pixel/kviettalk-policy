@@ -49,7 +49,7 @@ class _HangulLiaisonLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Nối âm trong tiếng Hàn (연음)')),
+      appBar: AppBar(title: const Text('Nối âm trong tiếng Hàn')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -62,7 +62,7 @@ class _HangulLiaisonLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '받침 nối sang âm tiết tiếp theo',
+                      'Phụ âm cuối nối sang âm tiết tiếp theo',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
@@ -70,7 +70,7 @@ class _HangulLiaisonLearningScreenState
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      'Khi một âm tiết có 받침 và phần tiếp theo bắt đầu bằng '
+                      'Khi một âm tiết có phụ âm cuối và phần tiếp theo bắt đầu bằng '
                       'nguyên âm, phụ âm cuối thường được nối sang đầu âm tiết '
                       'tiếp theo khi phát âm.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -222,7 +222,7 @@ class _LiaisonCard extends StatelessWidget {
             const SizedBox(height: 10),
             Chip(
               visualDensity: VisualDensity.compact,
-              label: Text('받침 ${example.finalConsonant}'),
+              label: Text('Phụ âm cuối ${example.finalConsonant}'),
             ),
             const SizedBox(height: 6),
             Text(example.explanation),

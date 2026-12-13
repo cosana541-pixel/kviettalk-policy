@@ -100,9 +100,9 @@ void main() {
       tester.getTopLeft(intermediateTitle).dy,
       lessThan(tester.getTopLeft(course).dy),
     );
-    expect(find.text('Nối âm (연음)'), findsOneWidget);
+    expect(find.text('Nối âm'), findsOneWidget);
     expect(
-      find.text('받침 + nguyên âm · Nghe cách nối âm · Quiz'),
+      find.text('Phụ âm cuối + nguyên âm · Nghe cách nối âm · Quiz'),
       findsOneWidget,
     );
     expect(tester.takeException(), isNull);
@@ -111,7 +111,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(course);
     await tester.pumpAndSettle();
-    expect(find.text('받침 nối sang âm tiết tiếp theo'), findsOneWidget);
+    expect(find.text('Phụ âm cuối nối sang âm tiết tiếp theo'), findsOneWidget);
     expect(find.byKey(const ValueKey('liaison-먹어요')), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -204,7 +204,7 @@ void main() {
       await tester.tap(find.byKey(const Key('back-to-liaison-learning')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('start-liaison-quiz')), findsOneWidget);
-      expect(find.text('Nối âm trong tiếng Hàn (연음)'), findsOneWidget);
+      expect(find.text('Nối âm trong tiếng Hàn'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );

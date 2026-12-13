@@ -49,7 +49,7 @@ class _HangulPalatalizationLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('구개음화 · Biến âm vòm miệng')),
+      appBar: AppBar(title: const Text('Biến âm vòm miệng')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -70,15 +70,7 @@ class _HangulPalatalizationLearningScreenState
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      '받침 ㄷ, ㅌ(ㄾ)이 조사나 접미사의 모음 ㅣ와 결합하면 '
-                      '[ㅈ], [ㅊ]으로 바뀌어 뒤 음절 첫소리로 발음됩니다.',
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onPrimaryContainer,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      'Khi 받침 ㄷ, ㅌ(ㄾ) kết hợp với nguyên âm ㅣ của trợ từ '
+                      'Khi phụ âm cuối ㄷ, ㅌ(ㄾ) kết hợp với nguyên âm ㅣ của trợ từ '
                       'hoặc hậu tố, chúng đổi thành [ㅈ], [ㅊ] và chuyển sang '
                       'đầu âm tiết sau.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -103,8 +95,6 @@ class _HangulPalatalizationLearningScreenState
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Text(
-                  '주의: 철자에 ㄷ/ㅌ + 이가 보인다고 항상 구개음화되는 것은 '
-                  '아닙니다. 조사·접미사와 결합하는 조건을 함께 확인하세요.\n'
                   'Lưu ý: Không phải mọi chữ viết có ㄷ/ㅌ + 이 đều biến âm. '
                   'Hãy kiểm tra 이 có phải là trợ từ hoặc hậu tố gắn với từ trước hay không.',
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -115,14 +105,14 @@ class _HangulPalatalizationLearningScreenState
             ),
             const SizedBox(height: 16),
             Text(
-              '확실한 기본 예시 · Ví dụ cơ bản',
+              'Ví dụ cơ bản',
               style: Theme.of(
                 context,
               ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
-              '스피커를 눌러 자연스러운 발음을 들어 보세요. / Nhấn loa để nghe phát âm.',
+              'Nhấn loa để nghe phát âm.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: colorScheme.onSurfaceVariant,
               ),
@@ -148,7 +138,7 @@ class _HangulPalatalizationLearningScreenState
                 ),
               ),
               icon: const Icon(Icons.quiz),
-              label: const Text('구개음화 퀴즈 시작 · Bắt đầu quiz'),
+              label: const Text('Bắt đầu quiz'),
             ),
           ],
         ),
@@ -191,7 +181,7 @@ class _PalatalizationCard extends StatelessWidget {
                 ),
                 IconButton(
                   key: ValueKey('palatalization-audio-${example.writtenForm}'),
-                  tooltip: '듣기 · Nghe ${example.writtenForm}',
+                  tooltip: 'Nghe ${example.writtenForm}',
                   onPressed: playingWrittenForm == null
                       ? () => onPlay(example)
                       : null,
@@ -233,11 +223,9 @@ class _PalatalizationCard extends StatelessWidget {
             const SizedBox(height: 10),
             Chip(
               visualDensity: VisualDensity.compact,
-              label: Text('받침 ${example.finalConsonant}'),
+              label: Text('Phụ âm cuối ${example.finalConsonant}'),
             ),
             const SizedBox(height: 6),
-            Text(example.koreanExplanation),
-            const SizedBox(height: 4),
             Text(example.vietnameseExplanation),
           ],
         ),

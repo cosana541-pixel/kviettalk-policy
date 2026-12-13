@@ -51,7 +51,7 @@ class _HangulLiquidizationLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('유음화 · Biến âm lỏng')),
+      appBar: AppBar(title: const Text('Biến âm lỏng')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -64,18 +64,10 @@ class _HangulLiquidizationLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'ㄴ과 ㄹ이 만나면 [ㄹㄹ]',
+                      'Khi ㄴ gặp ㄹ, chúng được đọc thành [ㄹㄹ]',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      '유음화는 ㄴ과 ㄹ이 서로 만나면 ㄴ이 [ㄹ]로 바뀌어 '
-                      '두 소리가 [ㄹㄹ]로 이어지는 현상입니다.',
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onPrimaryContainer,
                       ),
                     ),
                     const SizedBox(height: 8),
@@ -106,10 +98,6 @@ class _HangulLiquidizationLearningScreenState
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Text(
-                  '팁: 모든 ㄴ+ㄹ 조합이 유음화되는 것은 아닙니다. 생산량[생산냥]처럼 '
-                  'ㄹ이 [ㄴ]으로 발음되는 예외도 있으므로 사전의 표준 발음을 확인하세요. '
-                  '줄넘기[줄럼끼]처럼 된소리되기가 함께 일어나는 단어는 다음 단계에서 '
-                  '따로 익히는 것이 좋습니다.\n'
                   'Mẹo: Không phải mọi tổ hợp ㄴ+ㄹ đều biến thành [ㄹㄹ]. '
                   'Có ngoại lệ như 생산량[생산냥], trong đó ㄹ được đọc là [ㄴ]. '
                   'Những từ có thêm biến đổi khác nên được học riêng.',
@@ -121,14 +109,13 @@ class _HangulLiquidizationLearningScreenState
             ),
             const SizedBox(height: 16),
             Text(
-              '표준 발음 예시 · Ví dụ phát âm chuẩn',
+              'Ví dụ phát âm chuẩn',
               style: Theme.of(
                 context,
               ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
-              '스피커를 눌러 표시된 표준 발음을 들어 보세요. / '
               'Nhấn loa để nghe cách phát âm chuẩn.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: colorScheme.onSurfaceVariant,
@@ -155,7 +142,7 @@ class _HangulLiquidizationLearningScreenState
                 ),
               ),
               icon: const Icon(Icons.quiz),
-              label: const Text('유음화 퀴즈 시작 · Bắt đầu quiz'),
+              label: const Text('Bắt đầu quiz'),
             ),
           ],
         ),
@@ -198,7 +185,7 @@ class _LiquidizationCard extends StatelessWidget {
                 ),
                 IconButton(
                   key: ValueKey('liquidization-audio-${example.writtenForm}'),
-                  tooltip: '듣기 · Nghe ${example.writtenForm}',
+                  tooltip: 'Nghe ${example.writtenForm}',
                   onPressed: playingWrittenForm == null
                       ? () => onPlay(example)
                       : null,
@@ -243,8 +230,6 @@ class _LiquidizationCard extends StatelessWidget {
               label: Text(example.rule),
             ),
             const SizedBox(height: 6),
-            Text(example.koreanExplanation),
-            const SizedBox(height: 4),
             Text(example.vietnameseExplanation),
           ],
         ),

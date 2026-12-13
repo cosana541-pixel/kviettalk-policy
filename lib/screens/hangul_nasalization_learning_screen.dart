@@ -49,7 +49,7 @@ class _HangulNasalizationLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('비음화 · Biến âm mũi')),
+      appBar: AppBar(title: const Text('Biến âm mũi')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -66,14 +66,6 @@ class _HangulNasalizationLearningScreenState
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      '받침의 ㄱ, ㄷ, ㅂ 계열 소리가 뒤의 비음 ㄴ 또는 ㅁ을 만나면 '
-                      '각각 [ㅇ], [ㄴ], [ㅁ]으로 바뀌어 발음됩니다.',
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onPrimaryContainer,
                       ),
                     ),
                     const SizedBox(height: 8),
@@ -112,10 +104,7 @@ class _HangulNasalizationLearningScreenState
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Text(
-                  '팁: 철자에 ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅍ이 보여도 받침에서는 '
-                  '[ㄷ] 또는 [ㅂ] 계열 소리가 될 수 있습니다. 먼저 뒤에 ㄴ/ㅁ이 '
-                  '오는지 확인하고 실제 발음을 함께 익히세요.\n'
-                  'Mẹo: Một số 받침 được viết là ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅍ nhưng '
+                  'Mẹo: Một số phụ âm cuối được viết là ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅍ nhưng '
                   'có thể thuộc nhóm âm [ㄷ] hoặc [ㅂ]. Hãy kiểm tra xem phía '
                   'sau có ㄴ/ㅁ hay không và học cùng cách phát âm thực tế.',
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -126,14 +115,14 @@ class _HangulNasalizationLearningScreenState
             ),
             const SizedBox(height: 16),
             Text(
-              '확실한 기본 예시 · Ví dụ cơ bản',
+              'Ví dụ cơ bản',
               style: Theme.of(
                 context,
               ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
-              '스피커를 눌러 자연스러운 발음을 들어 보세요. / Nhấn loa để nghe phát âm.',
+              'Nhấn loa để nghe phát âm.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: colorScheme.onSurfaceVariant,
               ),
@@ -159,7 +148,7 @@ class _HangulNasalizationLearningScreenState
                 ),
               ),
               icon: const Icon(Icons.quiz),
-              label: const Text('비음화 퀴즈 시작 · Bắt đầu quiz'),
+              label: const Text('Bắt đầu quiz'),
             ),
           ],
         ),
@@ -202,7 +191,7 @@ class _NasalizationCard extends StatelessWidget {
                 ),
                 IconButton(
                   key: ValueKey('nasalization-audio-${example.writtenForm}'),
-                  tooltip: '듣기 · Nghe ${example.writtenForm}',
+                  tooltip: 'Nghe ${example.writtenForm}',
                   onPressed: playingWrittenForm == null
                       ? () => onPlay(example)
                       : null,
@@ -245,12 +234,10 @@ class _NasalizationCard extends StatelessWidget {
             Chip(
               visualDensity: VisualDensity.compact,
               label: Text(
-                '받침 ${example.finalConsonantFamily} → ${example.nasalConsonant}',
+                'Phụ âm cuối ${example.finalConsonantFamily} → ${example.nasalConsonant}',
               ),
             ),
             const SizedBox(height: 6),
-            Text(example.koreanExplanation),
-            const SizedBox(height: 4),
             Text(example.vietnameseExplanation),
           ],
         ),

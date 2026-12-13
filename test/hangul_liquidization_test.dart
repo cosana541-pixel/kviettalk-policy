@@ -67,7 +67,7 @@ void main() {
         question.options.where((option) => option == question.correctAnswer),
         hasLength(1),
       );
-      expect(question.explanation, contains('/'));
+      expect(question.explanation, isNot(contains(' / ')));
       correctPositions[question.options.indexOf(question.correctAnswer)]++;
     }
     expect(correctPositions, const [2, 2, 2, 2]);
@@ -96,14 +96,14 @@ void main() {
         tester.getTopLeft(nasalization).dy,
         lessThan(tester.getTopLeft(liquidization).dy),
       );
-      expect(find.text('유음화 · Biến âm lỏng'), findsOneWidget);
+      expect(find.text('Biến âm lỏng'), findsOneWidget);
       expect(find.textContaining('ㄴ + ㄹ / ㄹ + ㄴ → ㄹㄹ'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
       await tester.ensureVisible(liquidization);
       await tester.tap(liquidization);
       await tester.pumpAndSettle();
-      expect(find.text('유음화 · Biến âm lỏng'), findsOneWidget);
+      expect(find.text('Biến âm lỏng'), findsOneWidget);
       expect(find.textContaining('ㄴ + ㄹ → [ㄹㄹ]'), findsOneWidget);
       expect(find.textContaining('ㄹ + ㄴ → [ㄹㄹ]'), findsOneWidget);
       expect(tester.takeException(), isNull);
@@ -170,7 +170,7 @@ void main() {
     await tester.tap(find.byKey(const Key('back-to-liquidization-learning')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('start-liquidization-quiz')), findsOneWidget);
-    expect(find.text('유음화 · Biến âm lỏng'), findsOneWidget);
+    expect(find.text('Biến âm lỏng'), findsOneWidget);
     expect(tester.takeException(), isNull);
 
     await tester.pumpWidget(const SizedBox());

@@ -1,4 +1,5 @@
 import java.io.FileInputStream
+import java.util.Base64
 import java.util.Properties
 
 plugins {
@@ -22,6 +23,62 @@ val hasReleaseSigningConfig = listOf(
     "keyPassword",
 ).all { key -> keystoreProperties.getProperty(key).isNullOrBlank().not() }
 
+val dartDefines = (project.findProperty("dart-defines") as String?)
+    .orEmpty()
+    .split(',')
+    .mapNotNull { encoded ->
+        runCatching {
+            String(Base64.getDecoder().decode(encoded), Charsets.UTF_8)
+        }.getOrNull()
+    }
+    .filter { it.contains('=') }
+    .associate { define -> define.substringBefore('=') to define.substringAfter('=') }
+
+val testAdMobAndroidAppId = "ca-app-pub-3940256099942544~3347511713"
+val releaseAdMobAndroidAppId = dartDefines["ADMOB_ANDROID_APP_ID"]
+val releaseAdMobAndroidBannerAdUnitId = dartDefines["ADMOB_ANDROID_BANNER_AD_UNIT_ID"]
+val samplePublisher = testAdMobAndroidAppId.substringBefore('~')
+
+abstract class ValidateReleaseAdMob : DefaultTask() {
+    @get:Input
+    abstract val validAppId: Property<Boolean>
+
+    @get:Input
+    abstract val validBannerId: Property<Boolean>
+
+    @TaskAction
+    fun validate() {
+        require(validAppId.get()) {
+            "Release requires a production ADMOB_ANDROID_APP_ID dart-define."
+        }
+        require(validBannerId.get()) {
+            "Release requires a production ADMOB_ANDROID_BANNER_AD_UNIT_ID dart-define."
+        }
+    }
+}
+
+androidComponents {
+    onVariants(selector().withBuildType("release")) { variant ->
+        val validation = tasks.register<ValidateReleaseAdMob>(
+            "validate${variant.name.replaceFirstChar { it.uppercaseChar() }}AdMob",
+        ) {
+            validAppId.set(
+                releaseAdMobAndroidAppId?.let {
+                    it.matches(Regex("ca-app-pub-\\d{16}~\\d{10}")) &&
+                        it.substringBefore('~') != samplePublisher
+                } ?: false,
+            )
+            validBannerId.set(
+                releaseAdMobAndroidBannerAdUnitId?.let {
+                    it.matches(Regex("ca-app-pub-\\d{16}/\\d{10}")) &&
+                        it.substringBefore('/') != samplePublisher
+                } ?: false,
+            )
+        }
+        variant.lifecycleTasks.registerPreBuild(validation)
+    }
+}
+
 android {
     namespace = "com.cosana.kviettalk"
     compileSdk = flutter.compileSdkVersion
@@ -44,6 +101,7 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["admobAppId"] = testAdMobAndroidAppId
     }
 
     signingConfigs {
@@ -58,7 +116,12 @@ android {
     }
 
     buildTypes {
+        debug {
+            manifestPlaceholders["admobAppId"] = testAdMobAndroidAppId
+        }
         release {
+            manifestPlaceholders["admobAppId"] =
+                releaseAdMobAndroidAppId ?: "missing-production-admob-app-id"
             signingConfig = if (hasReleaseSigningConfig) {
                 signingConfigs.getByName("release")
             } else {

@@ -49,7 +49,7 @@ class _HangulTensificationLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('된소리되기 · Căng hóa phụ âm')),
+      appBar: AppBar(title: const Text('Căng hóa phụ âm')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -70,15 +70,7 @@ class _HangulTensificationLearningScreenState
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      '앞 음절의 받침 뒤에서 평음 ㄱ, ㄷ, ㅂ, ㅅ, ㅈ이 '
-                      '각각 된소리 [ㄲ], [ㄸ], [ㅃ], [ㅆ], [ㅉ]처럼 발음되는 현상입니다.',
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onPrimaryContainer,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      'Sau 받침 của âm tiết trước, các phụ âm thường ㄱ, ㄷ, ㅂ, '
+                      'Sau phụ âm cuối của âm tiết trước, các phụ âm thường ㄱ, ㄷ, ㅂ, '
                       'ㅅ, ㅈ có thể được phát âm căng lần lượt thành '
                       'ㄲ, ㄸ, ㅃ, ㅆ, ㅉ.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -103,9 +95,7 @@ class _HangulTensificationLearningScreenState
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Text(
-                  '주의: 모든 받침 뒤의 평음이 무조건 된소리가 되는 것은 아닙니다. '
-                  '철자만 보고 기계적으로 바꾸지 말고, 배운 단어의 실제 발음을 함께 익히세요.\n'
-                  'Lưu ý: Không phải mọi phụ âm thường sau 받침 đều tự động '
+                  'Lưu ý: Không phải mọi phụ âm thường sau phụ âm cuối đều tự động '
                   'căng hóa. Đừng chỉ đổi máy móc theo chữ viết; hãy học cùng '
                   'cách phát âm thực tế của từ.',
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -116,14 +106,14 @@ class _HangulTensificationLearningScreenState
             ),
             const SizedBox(height: 16),
             Text(
-              '확실한 기본 예시 · Ví dụ cơ bản',
+              'Ví dụ cơ bản',
               style: Theme.of(
                 context,
               ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
-              '스피커를 눌러 자연스러운 발음을 들어 보세요. / Nhấn loa để nghe phát âm.',
+              'Nhấn loa để nghe phát âm.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: colorScheme.onSurfaceVariant,
               ),
@@ -149,7 +139,7 @@ class _HangulTensificationLearningScreenState
                 ),
               ),
               icon: const Icon(Icons.quiz),
-              label: const Text('된소리되기 퀴즈 시작 · Bắt đầu quiz'),
+              label: const Text('Bắt đầu quiz'),
             ),
           ],
         ),
@@ -192,7 +182,7 @@ class _TensificationCard extends StatelessWidget {
                 ),
                 IconButton(
                   key: ValueKey('tensification-audio-${example.writtenForm}'),
-                  tooltip: '듣기 · Nghe ${example.writtenForm}',
+                  tooltip: 'Nghe ${example.writtenForm}',
                   onPressed: playingWrittenForm == null
                       ? () => onPlay(example)
                       : null,
@@ -235,12 +225,10 @@ class _TensificationCard extends StatelessWidget {
             Chip(
               visualDensity: VisualDensity.compact,
               label: Text(
-                '받침 ${example.finalConsonant} → ${example.tenseConsonant}',
+                'Phụ âm cuối ${example.finalConsonant} → ${example.tenseConsonant}',
               ),
             ),
             const SizedBox(height: 6),
-            Text(example.koreanExplanation),
-            const SizedBox(height: 4),
             Text(example.vietnameseExplanation),
           ],
         ),

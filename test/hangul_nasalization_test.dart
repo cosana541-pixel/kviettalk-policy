@@ -96,7 +96,7 @@ void main() {
       );
       final tensification = find.byKey(const Key('tensification-course'));
       expect(tensification, findsOneWidget);
-      expect(find.text('비음화 · Biến âm mũi'), findsOneWidget);
+      expect(find.text('Biến âm mũi'), findsOneWidget);
       expect(
         find.text('ㄱ·ㄷ·ㅂ + ㄴ/ㅁ → ㅇ·ㄴ·ㅁ · Nghe phát âm · Quiz'),
         findsOneWidget,
@@ -134,8 +134,8 @@ void main() {
       ),
     );
 
-    expect(find.textContaining('먼저 뒤에 ㄴ/ㅁ이 오는지'), findsOneWidget);
-    expect(find.textContaining('Một số 받침'), findsOneWidget);
+    expect(find.textContaining('Hãy kiểm tra xem phía sau'), findsOneWidget);
+    expect(find.textContaining('Một số phụ âm cuối'), findsOneWidget);
     final firstAudio = find.byKey(const ValueKey('nasalization-audio-국물'));
     await tester.scrollUntilVisible(
       firstAudio,
@@ -208,7 +208,7 @@ void main() {
     await tester.tap(find.byKey(const Key('back-to-nasalization-learning')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('start-nasalization-quiz')), findsOneWidget);
-    expect(find.text('비음화 · Biến âm mũi'), findsOneWidget);
+    expect(find.text('Biến âm mũi'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

@@ -116,7 +116,10 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('Ghép âm tiết Hangul'), findsOneWidget);
-    expect(find.text('Hiểu cấu trúc 초성 + 중성 (+ 종성) · Quiz'), findsOneWidget);
+    expect(
+      find.text('Hiểu cấu trúc phụ âm đầu + nguyên âm (+ phụ âm cuối) · Quiz'),
+      findsOneWidget,
+    );
     expect(tester.takeException(), isNull);
 
     await tester.ensureVisible(course);

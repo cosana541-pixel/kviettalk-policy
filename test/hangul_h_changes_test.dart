@@ -71,7 +71,7 @@ void main() {
         question.options.where((option) => option == question.correctAnswer),
         hasLength(1),
       );
-      expect(question.explanation, contains('/'));
+      expect(question.explanation, isNot(contains(' / ')));
       correctPositions[question.options.indexOf(question.correctAnswer)]++;
     }
     expect(correctPositions, const [2, 2, 2, 2]);
@@ -98,14 +98,17 @@ void main() {
       tester.getTopLeft(liquidization).dy,
       lessThan(tester.getTopLeft(hChanges).dy),
     );
-    expect(find.text('ㅎ 관련 발음 변화 · Biến đổi âm ㅎ'), findsOneWidget);
-    expect(find.textContaining('ㅎ과 만나 거센소리'), findsOneWidget);
+    expect(find.text('Biến đổi âm ㅎ'), findsOneWidget);
+    expect(
+      find.textContaining('Kết hợp với ㅎ thành âm bật hơi'),
+      findsOneWidget,
+    );
     expect(tester.takeException(), isNull);
 
     await _bringIntoTapArea(tester, hChanges);
     await tester.tap(hChanges);
     await tester.pumpAndSettle();
-    expect(find.text('ㅎ 발음 변화 · Biến đổi âm ㅎ'), findsOneWidget);
+    expect(find.text('Biến đổi âm ㅎ'), findsOneWidget);
     expect(find.byKey(const Key('h-changes-rules')), findsOneWidget);
     expect(find.byKey(const Key('h-deletion-note')), findsOneWidget);
     expect(tester.takeException(), isNull);
@@ -177,7 +180,7 @@ void main() {
     await tester.tap(find.byKey(const Key('back-to-h-changes-learning')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('start-h-changes-quiz')), findsOneWidget);
-    expect(find.text('ㅎ 발음 변화 · Biến đổi âm ㅎ'), findsOneWidget);
+    expect(find.text('Biến đổi âm ㅎ'), findsOneWidget);
     expect(tester.takeException(), isNull);
 
     await tester.pumpWidget(const SizedBox());

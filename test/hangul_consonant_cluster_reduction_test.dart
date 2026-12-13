@@ -77,7 +77,7 @@ void main() {
         question.options.where((option) => option == question.correctAnswer),
         hasLength(1),
       );
-      expect(question.explanation, contains('/'));
+      expect(question.explanation, isNot(contains(' / ')));
       correctPositions[question.options.indexOf(question.correctAnswer)]++;
     }
     expect(correctPositions, const [2, 2, 2, 2]);
@@ -106,7 +106,7 @@ void main() {
       tester.getTopLeft(hChanges).dy,
       lessThan(tester.getTopLeft(course).dy),
     );
-    expect(find.text('자음군 단순화 · Giản lược cụm phụ âm'), findsOneWidget);
+    expect(find.text('Giản lược cụm phụ âm'), findsOneWidget);
     expect(tester.takeException(), isNull);
 
     // A following advanced card lets this course settle directly below the

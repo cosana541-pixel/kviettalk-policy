@@ -2,6 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart'
+    show InitializationStatus;
+import 'package:google_mobile_ads/src/ad_instance_manager.dart'
+    show instanceManager;
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -159,6 +163,16 @@ void main() {
   testWidgets('home opens Hangeul basics and keeps existing Quiz entry', (
     tester,
   ) async {
+    final messenger = tester.binding.defaultBinaryMessenger;
+    final channel = instanceManager.channel;
+    messenger.setMockMethodCallHandler(
+      channel,
+      (call) async => call.method == 'MobileAds#initialize'
+          ? InitializationStatus({})
+          : null,
+    );
+    addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+
     SharedPreferences.setMockInitialValues({
       LearningStatsKeys.firstRunGuideSeen: true,
     });

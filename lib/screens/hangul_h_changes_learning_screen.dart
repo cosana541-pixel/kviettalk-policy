@@ -51,7 +51,7 @@ class _HangulHChangesLearningScreenState
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('ㅎ 발음 변화 · Biến đổi âm ㅎ')),
+      appBar: AppBar(title: const Text('Biến đổi âm ㅎ')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -64,19 +64,10 @@ class _HangulHChangesLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'ㅎ과 만나면 거센소리',
+                      'Khi gặp ㅎ, âm trở thành âm bật hơi',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      '받침 ㅎ, ㄶ, ㅀ 뒤에 ㄱ, ㄷ, ㅈ이 오거나 '
-                      'ㄱ, ㄷ, ㅂ, ㅈ 계열 받침 뒤에 ㅎ이 오면 '
-                      '두 소리가 합쳐져 거센소리로 발음됩니다.',
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onPrimaryContainer,
                       ),
                     ),
                     const SizedBox(height: 8),
@@ -110,7 +101,7 @@ class _HangulHChangesLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '주의: 모음 앞에서는 ㅎ이 탈락해요',
+                      'Lưu ý: ㅎ bị lược bỏ trước nguyên âm',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         color: colorScheme.onTertiaryContainer,
                         fontWeight: FontWeight.bold,
@@ -118,8 +109,6 @@ class _HangulHChangesLearningScreenState
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      '받침 ㅎ, ㄶ, ㅀ 뒤에 모음으로 시작하는 어미나 접미사가 오면 '
-                      'ㅎ을 발음하지 않습니다. 놓아[노아], 많아[마ː나]처럼 들립니다.\n'
                       'Chú ý: Trước đuôi bắt đầu bằng nguyên âm, ㅎ cuối '
                       'không được phát âm, như 놓아[노아] và 많아[마ː나].',
                       key: const Key('h-deletion-note'),
@@ -133,14 +122,13 @@ class _HangulHChangesLearningScreenState
             ),
             const SizedBox(height: 16),
             Text(
-              '표준 발음 예시 · Ví dụ phát âm chuẩn',
+              'Ví dụ phát âm chuẩn',
               style: Theme.of(
                 context,
               ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
-              '스피커를 눌러 표시된 표준 발음을 들어 보세요. / '
               'Nhấn loa để nghe cách phát âm chuẩn.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                 color: colorScheme.onSurfaceVariant,
@@ -167,7 +155,7 @@ class _HangulHChangesLearningScreenState
                 ),
               ),
               icon: const Icon(Icons.quiz),
-              label: const Text('ㅎ 발음 변화 퀴즈 시작 · Bắt đầu quiz'),
+              label: const Text('Bắt đầu quiz'),
             ),
           ],
         ),
@@ -210,7 +198,7 @@ class _HChangeCard extends StatelessWidget {
                 ),
                 IconButton(
                   key: ValueKey('h-change-audio-${example.writtenForm}'),
-                  tooltip: '듣기 · Nghe ${example.writtenForm}',
+                  tooltip: 'Nghe ${example.writtenForm}',
                   onPressed: playingWrittenForm == null
                       ? () => onPlay(example)
                       : null,
@@ -253,8 +241,6 @@ class _HChangeCard extends StatelessWidget {
               label: Text(example.rule),
             ),
             const SizedBox(height: 6),
-            Text(example.koreanExplanation),
-            const SizedBox(height: 4),
             Text(example.vietnameseExplanation),
           ],
         ),

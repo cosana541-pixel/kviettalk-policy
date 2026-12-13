@@ -10,6 +10,87 @@ import '../utils/learning_direction.dart';
 import '../utils/learning_progress_tracker.dart';
 import '../utils/review_repository.dart';
 
+class QuizRound {
+  const QuizRound({required this.question, required this.options});
+
+  final Word question;
+  final List<Word> options;
+}
+
+class QuizQuestionGenerator {
+  QuizQuestionGenerator({Random? random}) : _random = random ?? Random();
+
+  final Random _random;
+
+  QuizRound? createRound(List<Word> words, LearningDirection direction) {
+    final candidates = words
+        .where(
+          (word) =>
+              word.questionText(direction).trim().isNotEmpty &&
+              word.answerText(direction).trim().isNotEmpty,
+        )
+        .toList();
+    final uniqueAnswers = candidates
+        .map((word) => word.answerText(direction).trim())
+        .toSet();
+    if (uniqueAnswers.length < 4) {
+      return null;
+    }
+
+    final question = candidates[_random.nextInt(candidates.length)];
+    final wrongOptions = _wrongOptionsFor(question, candidates, direction);
+    final options = <Word>[question, ...wrongOptions.take(3)]..shuffle(_random);
+
+    return QuizRound(
+      question: question,
+      options: List<Word>.unmodifiable(options),
+    );
+  }
+
+  List<Word> _wrongOptionsFor(
+    Word question,
+    List<Word> candidates,
+    LearningDirection direction,
+  ) {
+    final selectedAnswers = <String>{question.answerText(direction).trim()};
+    final categoryOptions =
+        candidates
+            .where(
+              (word) =>
+                  word.id != question.id &&
+                  word.categories.any(question.belongsToCategory),
+            )
+            .toList()
+          ..shuffle(_random);
+    final allOptions =
+        candidates.where((word) => word.id != question.id).toList()
+          ..shuffle(_random);
+    final wrongOptions = <Word>[];
+
+    void addOption(Word word) {
+      if (selectedAnswers.add(word.answerText(direction).trim())) {
+        wrongOptions.add(word);
+      }
+    }
+
+    for (final word in categoryOptions) {
+      if (wrongOptions.length == 3) {
+        return wrongOptions;
+      }
+      addOption(word);
+    }
+
+    for (final word in allOptions) {
+      if (wrongOptions.length == 3) {
+        return wrongOptions;
+      }
+      addOption(word);
+    }
+
+    return wrongOptions;
+  }
+}
+
 class QuizScreen extends StatefulWidget {
   const QuizScreen({super.key, required this.direction, this.onQuizAnswered});
 
@@ -21,11 +102,12 @@ class QuizScreen extends StatefulWidget {
 }
 
 class _QuizScreenState extends State<QuizScreen> {
-  final Random _random = Random();
+  final QuizQuestionGenerator _questionGenerator = QuizQuestionGenerator();
 
   Word? _question;
   List<Word> _options = <Word>[];
   Word? _selectedAnswer;
+  bool _hasEnoughQuestions = true;
 
   @override
   void didChangeDependencies() {
@@ -40,7 +122,7 @@ class _QuizScreenState extends State<QuizScreen> {
   Widget build(BuildContext context) {
     final words = context.watch<AppState>().words;
 
-    if (words.length < 4) {
+    if (words.length < 4 || !_hasEnoughQuestions) {
       return const _EmptyState(
         icon: Icons.quiz_outlined,
         message: 'Không đủ từ để tạo câu đố.',
@@ -73,7 +155,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 ),
                 const SizedBox(height: 12),
                 Text(
-                  question.vietnamese,
+                  question.questionText(widget.direction),
                   style: Theme.of(
                     context,
                   ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
@@ -108,7 +190,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 vertical: 8,
               ),
               title: Text(
-                option.korean,
+                option.answerText(widget.direction),
                 style: const TextStyle(fontWeight: FontWeight.w600),
               ),
               trailing: isAnswered && isCorrect
@@ -140,74 +222,32 @@ class _QuizScreenState extends State<QuizScreen> {
 
   void _makeQuestion() {
     final words = context.read<AppState>().words;
-    if (words.length < 4) {
-      return;
-    }
-
-    final question = words[_random.nextInt(words.length)];
-    final wrongOptions = _wrongOptionsFor(question, words);
-
-    final options = <Word>[question, ...wrongOptions.take(3)]..shuffle(_random);
+    final round = _questionGenerator.createRound(words, widget.direction);
 
     setState(() {
-      _question = question;
-      _options = options;
+      _hasEnoughQuestions = round != null;
+      _question = round?.question;
+      _options = round?.options ?? <Word>[];
       _selectedAnswer = null;
     });
   }
 
-  List<Word> _wrongOptionsFor(Word question, List<Word> words) {
-    final selectedIds = <String>{question.id};
-    final categoryOptions =
-        words
-            .where(
-              (word) =>
-                  word.id != question.id &&
-                  word.categories.any(question.belongsToCategory),
-            )
-            .toList()
-          ..shuffle(_random);
-    final allOptions = words.where((word) => word.id != question.id).toList()
-      ..shuffle(_random);
-    final wrongOptions = <Word>[];
-
-    void addOption(Word word) {
-      if (selectedIds.add(word.id)) {
-        wrongOptions.add(word);
-      }
-    }
-
-    for (final word in categoryOptions) {
-      if (wrongOptions.length == 3) {
-        return wrongOptions;
-      }
-      addOption(word);
-    }
-
-    for (final word in allOptions) {
-      if (wrongOptions.length == 3) {
-        return wrongOptions;
-      }
-      addOption(word);
-    }
-
-    return wrongOptions;
-  }
-
   Future<void> _selectAnswer(Word option) async {
-    if (_selectedAnswer != null) {
+    final question = _question;
+    if (question == null || _selectedAnswer != null) {
       return;
     }
 
+    final isCorrect = option.id == question.id;
     setState(() => _selectedAnswer = option);
 
     final preferences = await SharedPreferences.getInstance();
     await LearningProgressTracker(preferences).recordActivity();
     final reviewRepository = ReviewRepository(preferences);
-    if (option.id == _question?.id) {
-      await reviewRepository.removeWrongQuizWord(option);
+    if (isCorrect) {
+      await reviewRepository.removeWrongQuizWord(question);
     } else {
-      await reviewRepository.addWrongQuizWord(_question!);
+      await reviewRepository.addWrongQuizWord(question);
     }
     widget.onQuizAnswered?.call();
   }

@@ -20,6 +20,7 @@ class LearningProgressTracker {
   const LearningProgressTracker(this.preferences);
 
   static const int defaultDailyGoal = 10;
+  static final _pendingWrites = Expando<Future<void>>();
 
   final SharedPreferences preferences;
 
@@ -47,8 +48,19 @@ class LearningProgressTracker {
     );
   }
 
-  Future<void> recordActivity({DateTime? now}) async {
+  Future<void> recordActivity({DateTime? now}) {
     final activityDate = now ?? DateTime.now();
+    final previousWrite = _pendingWrites[preferences] ?? Future<void>.value();
+    final write = previousWrite.then((_) => _recordActivity(activityDate));
+    // Report failures to callers while letting later writes proceed.
+    _pendingWrites[preferences] = write.then<void>(
+      (_) {},
+      onError: (Object error, StackTrace stackTrace) {},
+    );
+    return write;
+  }
+
+  Future<void> _recordActivity(DateTime activityDate) async {
     final today = _dateKey(activityDate);
     final yesterday = _dateKey(activityDate.subtract(const Duration(days: 1)));
     final savedDate = preferences.getString(LearningStatsKeys.todayDate);
