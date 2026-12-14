@@ -29,7 +29,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㄷ',
     koreanExplanation: '받침 ㄷ이 접미사 이와 만나 [ㅈ]으로 바뀌어 이어집니다.',
     vietnameseExplanation:
-        '받침 ㄷ gặp hậu tố 이, đổi thành [ㅈ] rồi chuyển sang âm tiết sau.',
+        'Phụ âm cuối ㄷ gặp hậu tố 이, đổi thành [ㅈ] rồi chuyển sang âm tiết sau.',
   ),
   HangulPalatalizationExample(
     writtenForm: '같이',
@@ -39,7 +39,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㅌ',
     koreanExplanation: '받침 ㅌ이 접미사 이와 만나 [ㅊ]으로 바뀌어 이어집니다.',
     vietnameseExplanation:
-        '받침 ㅌ gặp hậu tố 이, đổi thành [ㅊ] rồi chuyển sang âm tiết sau.',
+        'Phụ âm cuối ㅌ gặp hậu tố 이, đổi thành [ㅊ] rồi chuyển sang âm tiết sau.',
   ),
   HangulPalatalizationExample(
     writtenForm: '밭이',
@@ -49,7 +49,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㅌ',
     koreanExplanation: '받침 ㅌ이 조사 이와 만나 [ㅊ]으로 바뀌어 이어집니다.',
     vietnameseExplanation:
-        '받침 ㅌ gặp trợ từ 이, đổi thành [ㅊ] rồi chuyển sang âm tiết sau.',
+        'Phụ âm cuối ㅌ gặp trợ từ 이, đổi thành [ㅊ] rồi chuyển sang âm tiết sau.',
   ),
   HangulPalatalizationExample(
     writtenForm: '해돋이',
@@ -59,7 +59,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㄷ',
     koreanExplanation: '돋의 받침 ㄷ이 접미사 이 앞에서 [ㅈ]으로 바뀝니다.',
     vietnameseExplanation:
-        '받침 ㄷ của 돋 đổi thành [ㅈ] trước hậu tố 이: 해돋이 → [해도지].',
+        'Phụ âm cuối ㄷ của 돋 đổi thành [ㅈ] trước hậu tố 이: 해돋이 → [해도지].',
   ),
   HangulPalatalizationExample(
     writtenForm: '미닫이',
@@ -69,7 +69,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㄷ',
     koreanExplanation: '닫의 받침 ㄷ이 접미사 이 앞에서 [ㅈ]으로 바뀝니다.',
     vietnameseExplanation:
-        '받침 ㄷ của 닫 đổi thành [ㅈ] trước hậu tố 이: 미닫이 → [미다지].',
+        'Phụ âm cuối ㄷ của 닫 đổi thành [ㅈ] trước hậu tố 이: 미닫이 → [미다지].',
   ),
   HangulPalatalizationExample(
     writtenForm: '맏이',
@@ -79,7 +79,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㄷ',
     koreanExplanation: '받침 ㄷ이 접미사 이와 만나 [ㅈ]으로 바뀌어 이어집니다.',
     vietnameseExplanation:
-        '받침 ㄷ gặp hậu tố 이, đổi thành [ㅈ]: 맏이 được phát âm là [마지].',
+        'Phụ âm cuối ㄷ gặp hậu tố 이, đổi thành [ㅈ]: 맏이 được phát âm là [마지].',
   ),
   HangulPalatalizationExample(
     writtenForm: '끝이',
@@ -89,7 +89,7 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㅌ',
     koreanExplanation: '받침 ㅌ이 조사 이와 만나 [ㅊ]으로 바뀌어 이어집니다.',
     vietnameseExplanation:
-        '받침 ㅌ gặp trợ từ 이, đổi thành [ㅊ]: 끝이 được phát âm là [끄치].',
+        'Phụ âm cuối ㅌ gặp trợ từ 이, đổi thành [ㅊ]: 끝이 được phát âm là [끄치].',
   ),
   HangulPalatalizationExample(
     writtenForm: '붙이다',
@@ -99,6 +99,6 @@ const hangulPalatalizationExamples = <HangulPalatalizationExample>[
     finalConsonant: 'ㅌ',
     koreanExplanation: '받침 ㅌ이 접미사 이와 만나 [ㅊ]으로 바뀌어 이어집니다.',
     vietnameseExplanation:
-        '받침 ㅌ gặp hậu tố 이, đổi thành [ㅊ]: 붙이다 được phát âm là [부치다].',
+        'Phụ âm cuối ㅌ gặp hậu tố 이, đổi thành [ㅊ]: 붙이다 được phát âm là [부치다].',
   ),
 ];

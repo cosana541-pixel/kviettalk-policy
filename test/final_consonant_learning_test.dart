@@ -155,7 +155,13 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(course);
     await tester.pumpAndSettle();
-    expect(find.text('16 phụ âm cuối đơn (홑받침)'), findsOneWidget);
+    expect(
+      find.text(
+        '16 dạng phụ âm cuối: 14 dạng đơn và 2 dạng viết lặp (ㄲ, ㅆ)\n'
+        '받침 16개 (홑받침 14개·쌍받침 2개)',
+      ),
+      findsOneWidget,
+    );
     expect(find.byKey(const ValueKey('final-consonant-ㄱ')), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -194,6 +200,8 @@ void main() {
       200,
       scrollable: find.byType(Scrollable).first,
     );
+    await tester.ensureVisible(nextAudio);
+    await tester.pumpAndSettle();
     await tester.tap(nextAudio);
     await tester.pump();
     expect(speechPlayer.stopCalls, 1);
@@ -298,7 +306,10 @@ void main() {
     await _completeQuiz(tester);
     await tester.tap(find.byKey(const Key('back-to-final-consonant-learning')));
     await tester.pumpAndSettle();
-    expect(find.text('Phụ âm cuối đơn'), findsOneWidget);
+    expect(
+      find.text('Phụ âm cuối đơn và âm cuối viết lặp (ㄲ, ㅆ)'),
+      findsOneWidget,
+    );
     expect(find.byKey(const Key('start-final-consonant-quiz')), findsOneWidget);
     expect(tester.takeException(), isNull);
   });

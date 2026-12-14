@@ -13,7 +13,7 @@ const hangulRieulNasalizationQuizQuestions = <HangulQuizQuestion>[
     ],
     correctAnswer: '받침 ㅁ 뒤의 ㄹ이 [ㄴ]으로 바뀐다.',
     explanation:
-        '제19항에 따라 받침 ㅁ 뒤의 ㄹ이 먼저 [ㄴ]으로 바뀌며, 그 결과 음력은 [음녁]으로 발음됩니다. / Theo Điều 19, ㄹ sau 받침 ㅁ đổi thành [ㄴ] trước, vì vậy 음력 được phát âm là [음녁].',
+        '제19항에 따라 받침 ㅁ 뒤의 ㄹ이 먼저 [ㄴ]으로 바뀌며, 그 결과 음력은 [음녁]으로 발음됩니다. / Theo Điều 19, ㄹ sau phụ âm cuối ㅁ đổi thành [ㄴ] trước, vì vậy 음력 được phát âm là [음녁].',
   ),
   HangulQuizQuestion(
     type: HangulQuizQuestionType.pronunciationGuide,
@@ -35,7 +35,7 @@ const hangulRieulNasalizationQuizQuestions = <HangulQuizQuestion>[
     ],
     correctAnswer: '받침 ㅇ 뒤에 연결된 ㄹ이 [ㄴ]으로 발음되기 때문이다.',
     explanation:
-        '제19항에 따라 받침 ㅇ 뒤의 ㄹ은 [ㄴ]으로 바뀌므로 [대ː통녕]입니다. / Theo Điều 19, ㄹ sau 받침 ㅇ đổi thành [ㄴ], tạo cách đọc [대ː통녕].',
+        '제19항에 따라 받침 ㅇ 뒤의 ㄹ은 [ㄴ]으로 바뀌므로 [대ː통녕]입니다. / Theo Điều 19, ㄹ sau phụ âm cuối ㅇ đổi thành [ㄴ], tạo cách đọc [대ː통녕].',
   ),
   HangulQuizQuestion(
     type: HangulQuizQuestionType.pronunciationGuide,
@@ -48,7 +48,7 @@ const hangulRieulNasalizationQuizQuestions = <HangulQuizQuestion>[
     ],
     correctAnswer: '받침 ㅁ, ㅇ 뒤에 연결되는 ㄹ은 [ㄴ]으로 발음한다.',
     explanation:
-        '표준 발음법 제19항의 핵심 규칙입니다. / Đây là quy tắc chính của Điều 19: ㄹ sau 받침 ㅁ hoặc ㅇ được đọc thành [ㄴ].',
+        '표준 발음법 제19항의 핵심 규칙입니다. / Đây là quy tắc chính của Điều 19: ㄹ sau phụ âm cuối ㅁ hoặc ㅇ được đọc thành [ㄴ].',
   ),
   HangulQuizQuestion(
     type: HangulQuizQuestionType.pronunciationGuide,

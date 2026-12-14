@@ -63,7 +63,7 @@ class _FinalConsonantLearningScreenState
     final colorScheme = Theme.of(context).colorScheme;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Phụ âm cuối đơn')),
+      appBar: AppBar(title: const Text('Phụ âm cuối đơn và âm cuối viết lặp (ㄲ, ㅆ)')),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
@@ -76,7 +76,7 @@ class _FinalConsonantLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '16 phụ âm cuối đơn (홑받침)',
+                      '16 dạng phụ âm cuối: 14 dạng đơn và 2 dạng viết lặp (ㄲ, ㅆ)\n받침 16개 (홑받침 14개·쌍받침 2개)',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
@@ -84,10 +84,7 @@ class _FinalConsonantLearningScreenState
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      '받침 là phụ âm cuối nằm dưới một âm tiết Hangeul. '
-                      'Dù có nhiều chữ, âm cuối đại diện được gom thành 7 nhóm: '
-                      '[ㄱ], [ㄴ], [ㄷ], [ㄹ], [ㅁ], [ㅂ], [ㅇ]. '
-                      'Hình chữ và âm cuối thực tế đôi khi khác nhau.',
+                      'Phụ âm cuối (받침) nằm dưới một âm tiết Hangeul. Dù có nhiều chữ, âm cuối đại diện được gom thành 7 nhóm: [ㄱ], [ㄴ], [ㄷ], [ㄹ], [ㅁ], [ㅂ], [ㅇ]. Hình chữ và âm cuối thực tế đôi khi khác nhau.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                       ),

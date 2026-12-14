@@ -40,7 +40,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
     ttsText: '넉',
     pronunciationGuide: 'Ở cuối từ, ㄳ được đọc bằng âm cuối [ㄱ].',
     koreanExplanation: '겹받침 ㄳ은 단어 끝에서 [ㄱ]으로 발음해요.',
-    vietnameseExplanation: 'Ở cuối từ, 받침 kép ㄳ được đọc bằng âm cuối [ㄱ].',
+    vietnameseExplanation: 'Ở cuối từ, phụ âm cuối kép ㄳ được đọc bằng âm cuối [ㄱ].',
     examples: ['넋'],
   ),
   CompoundFinalConsonantLearningItem(
@@ -57,7 +57,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
   CompoundFinalConsonantLearningItem(
     character: 'ㄶ',
     name: '많다',
-    pronunciation: '만타',
+    pronunciation: '만ː타',
     ttsText: '만타',
     pronunciationGuide: 'ㄶ để lại [ㄴ]; ㅎ làm âm ㄷ phía sau thành [ㅌ].',
     koreanExplanation: 'ㄶ의 기본 받침 소리는 [ㄴ]이에요. ㅎ 때문에 뒤의 ㄷ은 [ㅌ]으로 들려요.',
@@ -73,7 +73,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
     pronunciationGuide: 'Ở cuối từ, ㄺ thường được đọc bằng âm cuối [ㄱ].',
     koreanExplanation: '겹받침 ㄺ은 단어 끝에서 보통 [ㄱ]으로 발음해요.',
     vietnameseExplanation:
-        'Ở cuối từ, 받침 kép ㄺ thường được đọc bằng âm cuối [ㄱ].',
+        'Ở cuối từ, phụ âm cuối kép ㄺ thường được đọc bằng âm cuối [ㄱ].',
     examples: ['닭'],
   ),
   CompoundFinalConsonantLearningItem(
@@ -84,7 +84,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
     pronunciationGuide: 'Ở cuối từ, ㄻ được đọc bằng âm cuối [ㅁ].',
     koreanExplanation: '겹받침 ㄻ은 단어 끝에서 [ㅁ]으로 발음해요. ː는 긴소리 표시예요.',
     vietnameseExplanation:
-        'Ở cuối từ, 받침 kép ㄻ được đọc bằng âm cuối [ㅁ]. Dấu ː chỉ âm dài.',
+        'Ở cuối từ, phụ âm cuối kép ㄻ được đọc bằng âm cuối [ㅁ]. Dấu ː chỉ âm dài.',
     examples: ['삶'],
   ),
   CompoundFinalConsonantLearningItem(
@@ -94,7 +94,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
     ttsText: '여덜',
     pronunciationGuide: 'Trong 여덟, ㄼ được đọc bằng âm cuối [ㄹ].',
     koreanExplanation: '여덟의 겹받침 ㄼ은 [ㄹ]로 발음해요.',
-    vietnameseExplanation: 'Trong từ 여덟, 받침 kép ㄼ được đọc bằng âm cuối [ㄹ].',
+    vietnameseExplanation: 'Trong từ 여덟, phụ âm cuối kép ㄼ được đọc bằng âm cuối [ㄹ].',
     examples: ['여덟'],
   ),
   CompoundFinalConsonantLearningItem(
@@ -104,7 +104,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
     ttsText: '외골',
     pronunciationGuide: 'Ở cuối từ, ㄽ được đọc bằng âm cuối [ㄹ].',
     koreanExplanation: '겹받침 ㄽ은 단어 끝에서 [ㄹ]로 발음해요.',
-    vietnameseExplanation: 'Ở cuối từ, 받침 kép ㄽ được đọc bằng âm cuối [ㄹ].',
+    vietnameseExplanation: 'Ở cuối từ, phụ âm cuối kép ㄽ được đọc bằng âm cuối [ㄹ].',
     examples: ['외곬'],
   ),
   CompoundFinalConsonantLearningItem(
@@ -147,7 +147,7 @@ const compoundFinalConsonants = <CompoundFinalConsonantLearningItem>[
     ttsText: '갑',
     pronunciationGuide: 'Ở cuối từ, ㅄ được đọc bằng âm cuối [ㅂ].',
     koreanExplanation: '겹받침 ㅄ은 단어 끝에서 [ㅂ]으로 발음해요.',
-    vietnameseExplanation: 'Ở cuối từ, 받침 kép ㅄ được đọc bằng âm cuối [ㅂ].',
+    vietnameseExplanation: 'Ở cuối từ, phụ âm cuối kép ㅄ được đọc bằng âm cuối [ㅂ].',
     examples: ['값'],
   ),
 ];

@@ -84,10 +84,7 @@ class _CompoundFinalConsonantLearningScreenState
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      '겹받침은 두 자음이 한 받침 자리에 모인 글자예요. '
-                      '여기서는 글자와 기본 받침 소리만 익히고, 자세한 변화는 중급에서 배워요.\n'
-                      '겹받침 gồm hai phụ âm ở cùng vị trí 받침. '
-                      'Bài này học mặt chữ và âm cuối cơ bản; các biến đổi chi tiết sẽ học ở trình độ trung cấp.',
+                      '겹받침은 두 자음이 한 받침 자리에 모인 글자예요. 여기서는 글자와 기본 받침 소리만 익히고, 자세한 변화는 중급에서 배워요.\nPhụ âm cuối kép gồm hai phụ âm ở cùng vị trí âm cuối. Bài này học mặt chữ và âm cuối cơ bản; các biến đổi chi tiết sẽ học ở trình độ trung cấp.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                       ),

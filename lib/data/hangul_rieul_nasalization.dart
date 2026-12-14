@@ -29,7 +29,7 @@ const hangulRieulNasalizationExamples = <HangulRieulNasalizationExample>[
     ruleType: HangulRieulNasalizationRuleType.direct,
     koreanExplanation: '받침 ㅁ 뒤의 ㄹ이 비음 [ㄴ]으로 바뀝니다.',
     vietnameseExplanation:
-        'Sau 받침 ㅁ, ㄹ đổi thành âm mũi [ㄴ], vì vậy 음력 được đọc là [음녁].',
+        'Sau phụ âm cuối ㅁ, ㄹ đổi thành âm mũi [ㄴ], vì vậy 음력 được đọc là [음녁].',
   ),
   HangulRieulNasalizationExample(
     writtenForm: '침략',
@@ -39,7 +39,7 @@ const hangulRieulNasalizationExamples = <HangulRieulNasalizationExample>[
     ruleType: HangulRieulNasalizationRuleType.direct,
     koreanExplanation: '받침 ㅁ 뒤의 ㄹ이 [ㄴ]으로 바뀌며 첫 음절은 길게 발음합니다.',
     vietnameseExplanation:
-        'ㄹ sau 받침 ㅁ đổi thành [ㄴ]. Âm tiết đầu được phát âm dài: [침ː냑].',
+        'ㄹ sau phụ âm cuối ㅁ đổi thành [ㄴ]. Âm tiết đầu được phát âm dài: [침ː냑].',
   ),
   HangulRieulNasalizationExample(
     writtenForm: '대통령',
@@ -49,7 +49,7 @@ const hangulRieulNasalizationExamples = <HangulRieulNasalizationExample>[
     ruleType: HangulRieulNasalizationRuleType.direct,
     koreanExplanation: '받침 ㅇ 뒤의 ㄹ이 [ㄴ]으로 바뀌며 대는 길게 발음합니다.',
     vietnameseExplanation:
-        'ㄹ sau 받침 ㅇ đổi thành [ㄴ]; âm 대 được phát âm dài: [대ː통녕].',
+        'ㄹ sau phụ âm cuối ㅇ đổi thành [ㄴ]; âm 대 được phát âm dài: [대ː통녕].',
   ),
   HangulRieulNasalizationExample(
     writtenForm: '종로',
@@ -59,7 +59,7 @@ const hangulRieulNasalizationExamples = <HangulRieulNasalizationExample>[
     ruleType: HangulRieulNasalizationRuleType.direct,
     koreanExplanation: '받침 ㅇ 뒤의 ㄹ이 비음 [ㄴ]으로 바뀝니다.',
     vietnameseExplanation:
-        'Sau 받침 ㅇ, ㄹ đổi thành âm mũi [ㄴ], nên 종로 được đọc là [종노].',
+        'Sau phụ âm cuối ㅇ, ㄹ đổi thành âm mũi [ㄴ], nên 종로 được đọc là [종노].',
   ),
   HangulRieulNasalizationExample(
     writtenForm: '항로',
@@ -69,7 +69,7 @@ const hangulRieulNasalizationExamples = <HangulRieulNasalizationExample>[
     ruleType: HangulRieulNasalizationRuleType.direct,
     koreanExplanation: '받침 ㅇ 뒤의 ㄹ이 [ㄴ]으로 바뀌며 항은 길게 발음합니다.',
     vietnameseExplanation:
-        'ㄹ sau 받침 ㅇ đổi thành [ㄴ]; âm 항 được phát âm dài: [항ː노].',
+        'ㄹ sau phụ âm cuối ㅇ đổi thành [ㄴ]; âm 항 được phát âm dài: [항ː노].',
   ),
   HangulRieulNasalizationExample(
     writtenForm: '막론',

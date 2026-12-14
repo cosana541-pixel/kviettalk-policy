@@ -52,7 +52,7 @@ void main() {
       const {
         'ㄳ': '넉',
         'ㄵ': '안따',
-        'ㄶ': '만타',
+        'ㄶ': '만ː타',
         'ㄺ': '닥',
         'ㄻ': '삼ː',
         'ㄼ': '여덜',
@@ -73,7 +73,7 @@ void main() {
     expect(pronunciationQuestions, hasLength(7));
     expect(pronunciationQuestions.map((question) => question.correctAnswer), [
       '목',
-      '만타',
+      '만ː타',
       '삼ː',
       '여덜',
       '외골',

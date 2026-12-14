@@ -70,7 +70,7 @@ class _HangulRieulNasalizationLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '표준 발음법 제19항 · ㄹ → [ㄴ]',
+                      '표준 발음법 제19항 · ㄹ → [ㄴ]\nĐiều 19 về phát âm chuẩn · ㄹ → [ㄴ]',
                       key: const Key('rieul-nasalization-main-rule'),
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
@@ -85,8 +85,7 @@ class _HangulRieulNasalizationLearningScreenState
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      'Khi ㄹ đứng sau 받침 ㅁ hoặc ㅇ, ㄹ được đọc thành [ㄴ]. '
-                      'Khác với bài biến âm mũi cơ bản, chính ㄹ phía sau là âm thay đổi trước.',
+                      'Khi ㄹ đứng sau phụ âm cuối ㅁ hoặc ㅇ, ㄹ được đọc thành [ㄴ]. Khác với bài biến âm mũi cơ bản, chính ㄹ phía sau là âm thay đổi trước.',
                       style: TextStyle(color: colorScheme.onPrimaryContainer),
                     ),
                   ],
@@ -102,9 +101,7 @@ class _HangulRieulNasalizationLearningScreenState
                   '그 뒤 새로 생긴 ㄴ의 영향으로 앞 받침도 ㄱ→ㅇ, ㅂ→ㅁ으로 비음화됩니다. '
                   '막론 → 막논 → [망논], 협력 → 협녁 → [혐녁] 순서입니다.',
               vietnamese:
-                  'Sau 받침 thuộc nhóm ㄱ hoặc ㅂ, ㄹ đổi thành [ㄴ] trước. '
-                  'Âm ㄴ mới xuất hiện tiếp tục làm âm cuối phía trước đổi thành âm mũi: '
-                  'ㄱ→ㅇ, ㅂ→ㅁ. Vì vậy cần theo đúng thứ tự của từng bước.',
+                  'Sau phụ âm cuối thuộc nhóm ㄱ hoặc ㅂ, ㄹ đổi thành [ㄴ] trước. Âm ㄴ mới xuất hiện tiếp tục làm âm cuối phía trước đổi thành âm mũi: ㄱ→ㅇ, ㅂ→ㅁ. Vì vậy cần theo đúng thứ tự của từng bước.',
             ),
             const SizedBox(height: 10),
             _RuleCard(

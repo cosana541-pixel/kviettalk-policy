@@ -31,7 +31,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㄱ',
     nasalConsonant: 'ㅇ',
     koreanExplanation: '받침 ㄱ이 뒤의 비음 ㅁ을 만나 [ㅇ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㄱ gặp phụ âm mũi ㅁ phía sau và đổi thành [ㅇ].',
+    vietnameseExplanation: 'Phụ âm cuối ㄱ gặp phụ âm mũi ㅁ phía sau và đổi thành [ㅇ].',
   ),
   HangulNasalizationExample(
     writtenForm: '먹는',
@@ -41,7 +41,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㄱ',
     nasalConsonant: 'ㅇ',
     koreanExplanation: '받침 ㄱ이 뒤의 비음 ㄴ을 만나 [ㅇ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㄱ gặp phụ âm mũi ㄴ phía sau và đổi thành [ㅇ].',
+    vietnameseExplanation: 'Phụ âm cuối ㄱ gặp phụ âm mũi ㄴ phía sau và đổi thành [ㅇ].',
   ),
   HangulNasalizationExample(
     writtenForm: '닫는',
@@ -51,7 +51,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㄷ',
     nasalConsonant: 'ㄴ',
     koreanExplanation: '받침 ㄷ이 뒤의 비음 ㄴ을 만나 [ㄴ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㄷ gặp phụ âm mũi ㄴ phía sau và đổi thành [ㄴ].',
+    vietnameseExplanation: 'Phụ âm cuối ㄷ gặp phụ âm mũi ㄴ phía sau và đổi thành [ㄴ].',
   ),
   HangulNasalizationExample(
     writtenForm: '있는',
@@ -61,7 +61,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㅆ([ㄷ])',
     nasalConsonant: 'ㄴ',
     koreanExplanation: '받침 ㅆ은 [ㄷ] 계열 소리이고, ㄴ 앞에서 [ㄴ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㅆ thuộc nhóm âm [ㄷ] và đổi thành [ㄴ] trước ㄴ.',
+    vietnameseExplanation: 'Phụ âm cuối ㅆ thuộc nhóm âm [ㄷ] và đổi thành [ㄴ] trước ㄴ.',
   ),
   HangulNasalizationExample(
     writtenForm: '앞문',
@@ -71,7 +71,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㅍ([ㅂ])',
     nasalConsonant: 'ㅁ',
     koreanExplanation: '받침 ㅍ은 [ㅂ] 계열 소리이고, ㅁ 앞에서 [ㅁ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㅍ thuộc nhóm âm [ㅂ] và đổi thành [ㅁ] trước ㅁ.',
+    vietnameseExplanation: 'Phụ âm cuối ㅍ thuộc nhóm âm [ㅂ] và đổi thành [ㅁ] trước ㅁ.',
   ),
   HangulNasalizationExample(
     writtenForm: '밥물',
@@ -81,7 +81,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㅂ',
     nasalConsonant: 'ㅁ',
     koreanExplanation: '받침 ㅂ이 뒤의 비음 ㅁ을 만나 [ㅁ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㅂ gặp phụ âm mũi ㅁ phía sau và đổi thành [ㅁ].',
+    vietnameseExplanation: 'Phụ âm cuối ㅂ gặp phụ âm mũi ㅁ phía sau và đổi thành [ㅁ].',
   ),
   HangulNasalizationExample(
     writtenForm: '꽃망울',
@@ -91,7 +91,7 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㅊ([ㄷ])',
     nasalConsonant: 'ㄴ',
     koreanExplanation: '받침 ㅊ은 [ㄷ] 계열 소리이고, ㅁ 앞에서 [ㄴ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㅊ thuộc nhóm âm [ㄷ] và đổi thành [ㄴ] trước ㅁ.',
+    vietnameseExplanation: 'Phụ âm cuối ㅊ thuộc nhóm âm [ㄷ] và đổi thành [ㄴ] trước ㅁ.',
   ),
   HangulNasalizationExample(
     writtenForm: '잡는',
@@ -101,6 +101,6 @@ const hangulNasalizationExamples = <HangulNasalizationExample>[
     finalConsonantFamily: 'ㅂ',
     nasalConsonant: 'ㅁ',
     koreanExplanation: '받침 ㅂ이 뒤의 비음 ㄴ을 만나 [ㅁ]으로 바뀝니다.',
-    vietnameseExplanation: '받침 ㅂ gặp phụ âm mũi ㄴ phía sau và đổi thành [ㅁ].',
+    vietnameseExplanation: 'Phụ âm cuối ㅂ gặp phụ âm mũi ㄴ phía sau và đổi thành [ㅁ].',
   ),
 ];

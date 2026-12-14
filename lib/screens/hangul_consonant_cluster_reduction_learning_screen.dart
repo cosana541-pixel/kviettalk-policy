@@ -84,17 +84,14 @@ class _HangulConsonantClusterReductionLearningScreenState
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      'Khi 받침 kép đứng cuối âm tiết hoặc trước một phụ âm, '
-                      'nó được phát âm thành một 받침 đại diện theo quy tắc phát âm chuẩn.',
+                      'Khi phụ âm cuối kép đứng cuối âm tiết hoặc trước một phụ âm, nó được phát âm thành một âm cuối đại diện theo quy tắc phát âm chuẩn.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                       ),
                     ),
                     const SizedBox(height: 10),
                     Text(
-                      '이 단원 예시의 결과\n'
-                      'ㄳ·ㄺ → [ㄱ]   ㄵ → [ㄴ]   ㄻ → [ㅁ]\n'
-                      'ㄼ·ㄾ → [ㄹ]   ㄿ·ㅄ → [ㅂ]',
+                      '이 단원 예시의 결과\nKết quả của các ví dụ trong bài\nㄳ·ㄺ → [ㄱ]   ㄵ → [ㄴ]   ㄻ → [ㅁ]\nㄼ·ㄾ → [ㄹ]   ㄿ·ㅄ → [ㅂ]',
                       key: const Key('cluster-reduction-rules'),
                       style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
@@ -114,7 +111,7 @@ class _HangulConsonantClusterReductionLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '주의: 다음 규칙이 이어질 수 있어요',
+                      '주의: 다음 규칙이 이어질 수 있어요\nLưu ý: Có thể áp dụng thêm quy tắc khác',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         color: colorScheme.onTertiaryContainer,
                         fontWeight: FontWeight.bold,
@@ -122,11 +119,7 @@ class _HangulConsonantClusterReductionLearningScreenState
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      '자음군이 단순화된 뒤, 뒤 자음에 된소리되기 같은 다른 '
-                      '규칙이 별도로 적용될 수 있습니다. 예를 들어 앉다는 먼저 '
-                      'ㄵ → [ㄴ]으로 단순화되고, 이어서 ㄷ → [ㄸ]이 되어 [안따]입니다.\n'
-                      'Sau khi cụm phụ âm được giản lược, một quy tắc khác như '
-                      'căng hóa có thể tiếp tục được áp dụng. Vì vậy [안따] là kết quả của hai bước.',
+                      '겹받침을 한 받침으로 발음하는 예에서도 뒤 자음에 된소리되기가 함께 나타날 수 있어요. 예를 들어 앉다는 받침 부분이 [ㄴ], 뒤의 ㄷ은 [ㄸ]으로 나서 [안따]로 발음합니다.\nTrong một số trường hợp, giản lược cụm phụ âm và căng hóa cùng xuất hiện. Ví dụ, trong “앉다”, âm cuối là [ㄴ] và ㄷ được đọc thành [ㄸ], nên phát âm là [안따].',
                       key: const Key('cluster-reduction-chain-note'),
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onTertiaryContainer,
@@ -270,7 +263,7 @@ class _ClusterReductionCard extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             Text(
-              '겹받침 ${example.cluster} · 남는 받침 [${example.remainingFinal}]',
+              '겹받침 ${example.cluster} · 남는 받침 [${example.remainingFinal}]\nPhụ âm cuối kép ${example.cluster} · Phụ âm cuối còn lại [${example.remainingFinal}]',
               style: Theme.of(
                 context,
               ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),

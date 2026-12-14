@@ -14,7 +14,7 @@ const hangulNasalizationQuizQuestions = <HangulQuizQuestion>[
     options: ['암문', '앞문', '안문', '압문'],
     correctAnswer: '암문',
     explanation:
-        '받침 ㅍ의 대표음 [ㅂ]이 ㅁ 앞에서 [ㅁ]으로 비음화됩니다. / Âm [ㅂ] của 받침 ㅍ đổi thành [ㅁ]: [암문].',
+        '받침 ㅍ의 대표음 [ㅂ]이 ㅁ 앞에서 [ㅁ]으로 비음화됩니다. / Phụ âm cuối ㅍ có âm cuối đại diện [ㅂ]. Trước ㅁ, [ㅂ] đổi thành [ㅁ]: [암문].',
   ),
   HangulQuizQuestion(
     type: HangulQuizQuestionType.pronunciationGuide,

@@ -31,7 +31,7 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
     rule: 'ㄳ → [ㄱ]',
     koreanExplanation: '음절 끝의 겹받침 ㄳ은 표준 발음 [ㄱ]으로 소리 납니다.',
     vietnameseExplanation:
-        'Ở cuối âm tiết, 받침 kép ㄳ được phát âm chuẩn thành [ㄱ].',
+        'Ở cuối âm tiết, phụ âm cuối kép ㄳ được phát âm chuẩn thành [ㄱ].',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '앉다',
@@ -54,7 +54,7 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
     rule: 'ㄼ → [ㄹ]',
     koreanExplanation: '음절 끝의 겹받침 ㄼ은 표준 발음 [ㄹ]로 소리 납니다.',
     vietnameseExplanation:
-        'Ở cuối âm tiết, 받침 kép ㄼ được phát âm chuẩn thành [ㄹ].',
+        'Ở cuối âm tiết, phụ âm cuối kép ㄼ được phát âm chuẩn thành [ㄹ].',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '핥다',
@@ -77,7 +77,7 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
     rule: 'ㅄ → [ㅂ]',
     koreanExplanation: '음절 끝의 겹받침 ㅄ은 표준 발음 [ㅂ]으로 소리 납니다.',
     vietnameseExplanation:
-        'Ở cuối âm tiết, 받침 kép ㅄ được phát âm chuẩn thành [ㅂ].',
+        'Ở cuối âm tiết, phụ âm cuối kép ㅄ được phát âm chuẩn thành [ㅂ].',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '닭',
@@ -87,7 +87,7 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
     rule: 'ㄺ → [ㄱ]',
     koreanExplanation: '음절 끝의 겹받침 ㄺ은 표준 발음 [ㄱ]으로 소리 납니다.',
     vietnameseExplanation:
-        'Ở cuối âm tiết, 받침 kép ㄺ được phát âm chuẩn thành [ㄱ].',
+        'Ở cuối âm tiết, phụ âm cuối kép ㄺ được phát âm chuẩn thành [ㄱ].',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '삶',
@@ -99,7 +99,7 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
         '음절 끝의 겹받침 ㄻ은 표준 발음 [ㅁ]으로 소리 납니다. '
         '표준 발음의 장음은 [삼ː]으로 표시합니다.',
     vietnameseExplanation:
-        'Ở cuối âm tiết, 받침 kép ㄻ được phát âm chuẩn thành [ㅁ]. Dấu ː biểu thị nguyên âm dài.',
+        'Ở cuối âm tiết, phụ âm cuối kép ㄻ được phát âm chuẩn thành [ㅁ]. Dấu ː biểu thị nguyên âm dài.',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '읊다',

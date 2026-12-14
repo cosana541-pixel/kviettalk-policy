@@ -183,10 +183,10 @@ class _SyllableBuildingCard extends StatelessWidget {
               spacing: 8,
               runSpacing: 6,
               children: [
-                _PartLabel(label: '초성', value: example.initialConsonant),
-                _PartLabel(label: '중성', value: example.vowel),
+                _PartLabel(label: '초성\nPhụ âm đầu', value: example.initialConsonant),
+                _PartLabel(label: '중성\nNguyên âm', value: example.vowel),
                 if (example.finalConsonant != null)
-                  _PartLabel(label: '종성', value: example.finalConsonant!),
+                  _PartLabel(label: '종성\nPhụ âm cuối', value: example.finalConsonant!),
               ],
             ),
             const SizedBox(height: 12),

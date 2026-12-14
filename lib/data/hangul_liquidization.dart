@@ -28,7 +28,7 @@ const hangulLiquidizationExamples = <HangulLiquidizationExample>[
     afterPart: '라',
     rule: 'ㄴ + ㄹ → [ㄹㄹ]',
     koreanExplanation: '받침 ㄴ이 뒤의 ㄹ을 만나 [ㄹ]로 바뀝니다.',
-    vietnameseExplanation: '받침 ㄴ gặp ㄹ phía sau và đổi thành [ㄹ].',
+    vietnameseExplanation: 'Phụ âm cuối ㄴ gặp ㄹ phía sau và đổi thành [ㄹ].',
   ),
   HangulLiquidizationExample(
     writtenForm: '난로',
@@ -64,7 +64,7 @@ const hangulLiquidizationExamples = <HangulLiquidizationExample>[
     afterPart: '날',
     rule: 'ㄹ + ㄴ → [ㄹㄹ]',
     koreanExplanation: '뒤의 ㄴ이 받침 ㄹ을 만나 [ㄹ]로 바뀝니다.',
-    vietnameseExplanation: 'ㄴ phía sau gặp 받침 ㄹ và đổi thành [ㄹ].',
+    vietnameseExplanation: 'ㄴ phía sau gặp phụ âm cuối ㄹ và đổi thành [ㄹ].',
   ),
   HangulLiquidizationExample(
     writtenForm: '칼날',
@@ -73,7 +73,7 @@ const hangulLiquidizationExamples = <HangulLiquidizationExample>[
     afterPart: '날',
     rule: 'ㄹ + ㄴ → [ㄹㄹ]',
     koreanExplanation: '받침 ㄹ 뒤의 ㄴ이 [ㄹ]로 바뀌어 [칼랄]이 됩니다.',
-    vietnameseExplanation: 'ㄴ sau 받침 ㄹ đổi thành [ㄹ], tạo cách đọc [칼랄].',
+    vietnameseExplanation: 'ㄴ sau phụ âm cuối ㄹ đổi thành [ㄹ], tạo cách đọc [칼랄].',
   ),
   HangulLiquidizationExample(
     writtenForm: '물난리',
@@ -91,6 +91,6 @@ const hangulLiquidizationExamples = <HangulLiquidizationExample>[
     afterPart: '내',
     rule: 'ㄹ + ㄴ → [ㄹㄹ]',
     koreanExplanation: '받침 ㄹ 뒤의 ㄴ이 [ㄹ]로 바뀌어 [실래]가 됩니다.',
-    vietnameseExplanation: 'ㄴ sau 받침 ㄹ đổi thành [ㄹ], tạo cách đọc [실래].',
+    vietnameseExplanation: 'ㄴ sau phụ âm cuối ㄹ đổi thành [ㄹ], tạo cách đọc [실래].',
   ),
 ];

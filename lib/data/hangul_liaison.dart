@@ -28,7 +28,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '어요',
     finalConsonant: 'ㄱ',
     explanation:
-        '받침 ㄱ được nối sang trước nguyên âm ㅓ của âm tiết sau, vì vậy 먹어요 được đọc gần như [머거요].',
+        'Phụ âm cuối ㄱ chuyển sang làm âm đầu của âm tiết sau, trước nguyên âm ㅓ: 먹어요 được đọc là [머거요].',
   ),
   HangulLiaisonExample(
     writtenForm: '문을',
@@ -37,7 +37,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '을',
     finalConsonant: 'ㄴ',
     explanation:
-        '받침 ㄴ chuyển sang đầu âm tiết 을 và giữ nguyên âm ㄴ: 문을 → [무늘].',
+        'Phụ âm cuối ㄴ chuyển sang làm âm đầu của âm tiết sau và vẫn được phát âm là [ㄴ]: 문을 → [무늘].',
   ),
   HangulLiaisonExample(
     writtenForm: '닫아요',
@@ -46,7 +46,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '아요',
     finalConsonant: 'ㄷ',
     explanation:
-        '받침 ㄷ được nối sang trước nguyên âm ㅏ, nên 닫아요 được phát âm là [다다요].',
+        'Phụ âm cuối ㄷ được nối sang trước nguyên âm ㅏ, nên 닫아요 được phát âm là [다다요].',
   ),
   HangulLiaisonExample(
     writtenForm: '달이',
@@ -55,7 +55,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '이',
     finalConsonant: 'ㄹ',
     explanation:
-        '받침 ㄹ được nối sang âm tiết 이 và trở thành âm đầu của 리: 달이 → [다리].',
+        'Phụ âm cuối ㄹ được nối sang âm tiết 이 và trở thành âm đầu của 리: 달이 → [다리].',
   ),
   HangulLiaisonExample(
     writtenForm: '밤에',
@@ -64,7 +64,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '에',
     finalConsonant: 'ㅁ',
     explanation:
-        '받침 ㅁ được nối sang trước nguyên âm ㅔ, vì vậy 밤에 được đọc là [바메].',
+        'Phụ âm cuối ㅁ được nối sang trước nguyên âm ㅔ, vì vậy 밤에 được đọc là [바메].',
   ),
   HangulLiaisonExample(
     writtenForm: '집에',
@@ -73,7 +73,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '에',
     finalConsonant: 'ㅂ',
     explanation:
-        '받침 ㅂ được nối sang âm tiết 에 và phát âm bằng đúng âm ㅂ: 집에 → [지베].',
+        'Phụ âm cuối ㅂ được nối sang âm tiết 에 và phát âm bằng đúng âm ㅂ: 집에 → [지베].',
   ),
   HangulLiaisonExample(
     writtenForm: '옷이',
@@ -82,7 +82,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '이',
     finalConsonant: 'ㅅ',
     explanation:
-        '받침 ㅅ được nối sang âm tiết 이 và trở thành âm đầu của 시: 옷이 → [오시].',
+        'Phụ âm cuối ㅅ được nối sang âm tiết 이 và trở thành âm đầu của 시: 옷이 → [오시].',
   ),
   HangulLiaisonExample(
     writtenForm: '낮에',
@@ -91,7 +91,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '에',
     finalConsonant: 'ㅈ',
     explanation:
-        '받침 ㅈ được nối sang trước nguyên âm ㅔ, nên 낮에 được phát âm là [나제].',
+        'Phụ âm cuối ㅈ được nối sang trước nguyên âm ㅔ, nên 낮에 được phát âm là [나제].',
   ),
   HangulLiaisonExample(
     writtenForm: '꽃을',
@@ -99,7 +99,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     beforePart: '꽃',
     afterPart: '을',
     finalConsonant: 'ㅊ',
-    explanation: '받침 ㅊ được nối sang âm tiết 을 và giữ nguyên âm ㅊ: 꽃을 → [꼬츨].',
+    explanation: 'Phụ âm cuối ㅊ chuyển sang làm âm đầu của âm tiết sau và vẫn được phát âm là [ㅊ]: 꽃을 → [꼬츨].',
   ),
   HangulLiaisonExample(
     writtenForm: '부엌에',
@@ -108,7 +108,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '에',
     finalConsonant: 'ㅋ',
     explanation:
-        '받침 ㅋ được nối sang trước nguyên âm ㅔ, vì vậy 부엌에 được đọc là [부어케].',
+        'Phụ âm cuối ㅋ được nối sang trước nguyên âm ㅔ, vì vậy 부엌에 được đọc là [부어케].',
   ),
   HangulLiaisonExample(
     writtenForm: '밭에',
@@ -117,7 +117,7 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '에',
     finalConsonant: 'ㅌ',
     explanation:
-        '받침 ㅌ được nối sang trước nguyên âm ㅔ và giữ nguyên âm ㅌ: 밭에 → [바테].',
+        'Phụ âm cuối ㅌ chuyển sang làm âm đầu của âm tiết sau, trước nguyên âm ㅔ, và vẫn được phát âm là [ㅌ]: 밭에 → [바테].',
   ),
   HangulLiaisonExample(
     writtenForm: '앞에',
@@ -126,6 +126,6 @@ const hangulLiaisonExamples = <HangulLiaisonExample>[
     afterPart: '에',
     finalConsonant: 'ㅍ',
     explanation:
-        '받침 ㅍ được nối sang trước nguyên âm ㅔ, nên 앞에 được phát âm là [아페].',
+        'Phụ âm cuối ㅍ được nối sang trước nguyên âm ㅔ, nên 앞에 được phát âm là [아페].',
   ),
 ];
