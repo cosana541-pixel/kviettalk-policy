@@ -15,7 +15,7 @@ const hangulConsonantClusterReductionQuizQuestions = <HangulQuizQuestion>[
     options: ['안다', '안따', '앋따', '앉다'],
     correctAnswer: '안따',
     explanation:
-        'Sau ㄵ → [ㄴ], ㄷ tiếp tục được căng hóa thành [ㄸ]: [안따].',
+        'Trong “앉다”, phụ âm cuối được phát âm là [ㄴ] và ㄷ ở đầu âm tiết sau được phát âm thành [ㄸ]. Vì vậy, cách đọc là [안따].',
   ),
   HangulQuizQuestion(
     type: HangulQuizQuestionType.pronunciationGuide,
@@ -32,7 +32,7 @@ const hangulConsonantClusterReductionQuizQuestions = <HangulQuizQuestion>[
     options: ['할다', '핟따', '핥다', '할따'],
     correctAnswer: '할따',
     explanation:
-        'Sau ㄾ → [ㄹ], ㄷ tiếp tục được căng hóa thành [ㄸ]: [할따].',
+        'Trong “핥다”, phụ âm cuối được phát âm là [ㄹ] và ㄷ ở đầu âm tiết sau được phát âm thành [ㄸ]. Vì vậy, cách đọc là [할따].',
   ),
   HangulQuizQuestion(
     type: HangulQuizQuestionType.pronunciationGuide,

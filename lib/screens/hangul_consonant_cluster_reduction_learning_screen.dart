@@ -67,7 +67,7 @@ class _HangulConsonantClusterReductionLearningScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '겹받침은 한 받침으로 발음해요',
+                      '어말이나 자음 앞의 겹받침 발음',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
@@ -75,16 +75,14 @@ class _HangulConsonantClusterReductionLearningScreenState
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      '겹받침이 음절 끝이나 자음 앞에 오면 두 자음을 모두 '
-                      '소리 내지 않고, 단어와 환경에 따라 표준 발음법에 정해진 '
-                      '하나의 받침으로 발음합니다.',
+                      '이 단원 예시에서는 겹받침이 단어 끝이나 자음 앞에 오면 한 받침으로 발음합니다.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                       ),
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      'Khi phụ âm cuối kép đứng cuối âm tiết hoặc trước một phụ âm, nó được phát âm thành một âm cuối đại diện theo quy tắc phát âm chuẩn.',
+                      'Ở cuối từ hoặc trước một phụ âm, phụ âm cuối kép trong các ví dụ này được phát âm thành một âm cuối.',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                         color: colorScheme.onPrimaryContainer,
                       ),

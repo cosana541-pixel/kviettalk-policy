@@ -38,13 +38,12 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
     pronunciation: '안따',
     cluster: 'ㄵ',
     remainingFinal: 'ㄴ',
-    rule: 'ㄵ → [ㄴ]: 앉다 → 안다',
-    chainRule: '된소리되기: 안다 → 안따',
+    rule: 'ㄵ → [ㄴ]',
+    chainRule: '된소리되기 · ㄷ → [ㄸ]',
     koreanExplanation:
-        '먼저 겹받침 ㄵ이 [ㄴ]으로 단순화됩니다. '
-        '그런 다음 뒤의 ㄷ이 된소리 [ㄸ]으로 바뀌어 [안따]가 됩니다.',
+        '‘앉다’는 받침 부분이 [ㄴ], 뒤의 ㄷ이 [ㄸ]으로 소리 나서 [안따]로 발음합니다.',
     vietnameseExplanation:
-        'Trước hết ㄵ được giản lược thành [ㄴ]. Sau đó ㄷ được căng hóa thành [ㄸ], tạo ra [안따].',
+        'Trong “앉다”, phụ âm cuối được phát âm là [ㄴ] và ㄷ ở đầu âm tiết sau được phát âm thành [ㄸ]. Vì vậy, cách đọc là [안따].',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '여덟',
@@ -61,13 +60,12 @@ const hangulConsonantClusterReductionExamples = <HangulConsonantClusterReduction
     pronunciation: '할따',
     cluster: 'ㄾ',
     remainingFinal: 'ㄹ',
-    rule: 'ㄾ → [ㄹ]: 핥다 → 할다',
-    chainRule: '된소리되기: 할다 → 할따',
+    rule: 'ㄾ → [ㄹ]',
+    chainRule: '된소리되기 · ㄷ → [ㄸ]',
     koreanExplanation:
-        '먼저 겹받침 ㄾ이 [ㄹ]로 단순화됩니다. '
-        '그런 다음 뒤의 ㄷ이 된소리 [ㄸ]으로 바뀌어 [할따]가 됩니다.',
+        '‘핥다’는 받침 부분이 [ㄹ], 뒤의 ㄷ이 [ㄸ]으로 소리 나서 [할따]로 발음합니다.',
     vietnameseExplanation:
-        'Trước hết ㄾ được giản lược thành [ㄹ]. Sau đó ㄷ được căng hóa thành [ㄸ], tạo ra [할따].',
+        'Trong “핥다”, phụ âm cuối được phát âm là [ㄹ] và ㄷ ở đầu âm tiết sau được phát âm thành [ㄸ]. Vì vậy, cách đọc là [할따].',
   ),
   HangulConsonantClusterReductionExample(
     writtenForm: '값',
