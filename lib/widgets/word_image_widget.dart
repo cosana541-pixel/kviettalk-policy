@@ -35,9 +35,11 @@ class WordImageWidget extends StatelessWidget {
             ? null
             : Image.asset(
                 assetPath,
-                height: effectiveHeight,
-                width: effectiveWidth,
-                fit: BoxFit.cover,
+                fit: BoxFit.contain,
+                alignment: Alignment.center,
+                // Protect the image corners within the 8 px rounded frame.
+                frameBuilder: (_, child, _, _) =>
+                    Padding(padding: const EdgeInsets.all(3), child: child),
                 errorBuilder: (_, _, _) => _Placeholder(
                   height: effectiveHeight,
                   width: effectiveWidth,
@@ -45,17 +47,21 @@ class WordImageWidget extends StatelessWidget {
                 ),
               );
 
-        return ClipRRect(
-          borderRadius: BorderRadius.circular(8),
-          child:
-              image ??
-              _Placeholder(
-                height: effectiveHeight,
-                width: effectiveWidth,
-                icon: icon,
-                backgroundColor: colorScheme.surfaceContainerHighest,
-                foregroundColor: colorScheme.onSurfaceVariant,
-              ),
+        return SizedBox(
+          width: effectiveWidth,
+          height: effectiveHeight,
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child:
+                image ??
+                _Placeholder(
+                  height: effectiveHeight,
+                  width: effectiveWidth,
+                  icon: icon,
+                  backgroundColor: colorScheme.surfaceContainerHighest,
+                  foregroundColor: colorScheme.onSurfaceVariant,
+                ),
+          ),
         );
       },
     );
