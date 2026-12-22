@@ -2075,7 +2075,8 @@
     "vietnamesePronunciation": "꿘 아오",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_086.png"
   },
   {
     "id": "word.shopping.giay",
@@ -2107,7 +2108,8 @@
     "vietnamesePronunciation": "마우 삭",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_090.png"
   },
   {
     "id": "word.shopping.kich-co-12fb7aad",
@@ -3127,7 +3129,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_091.png"
   },
   {
     "id": "word.shopping.mau-trang",
@@ -3137,7 +3140,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_092.png"
   },
   {
     "id": "word.shopping.mau-do",
@@ -3147,7 +3151,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_093.png"
   },
   {
     "id": "word.shopping.mau-xanh-duong",
@@ -3157,7 +3162,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_094.png"
   },
   {
     "id": "word.shopping.tui",
@@ -3167,7 +3173,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_020.png"
   },
   {
     "id": "word.transport.khu-hoi",
@@ -3969,7 +3976,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_087.png"
   },
   {
     "id": "word.shopping.my-pham",
@@ -3990,7 +3998,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_088.png"
   },
   {
     "id": "word.shopping.qua-tang",
@@ -4000,7 +4009,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_079.png"
   },
   {
     "id": "word.shopping.gio-hang",
@@ -4010,7 +4020,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_012.png"
   },
   {
     "id": "word.shopping.thu-ngan",
@@ -6136,7 +6147,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_020.png"
   },
   {
     "id": "word.shopping.thanh-toan-bang-the",
@@ -6157,7 +6169,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_103.png"
   },
   {
     "id": "word.shopping.kich-co-e8e426cc",
@@ -6167,7 +6180,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_089.png"
   },
   {
     "id": "word.shopping.nho",
@@ -13698,7 +13712,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_095.png"
   },
   {
     "id": "word.shopping.do-dung-sinh-hoat",
@@ -13720,7 +13735,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_096.png"
   },
   {
     "id": "word.shopping.do-dung-phong-tam",
@@ -13731,7 +13747,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_097.png"
   },
   {
     "id": "word.shopping.quay-chat-tay-rua",
@@ -13742,7 +13759,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_098.png"
   },
   {
     "id": "word.shopping.quay-thuc-pham",
@@ -13753,7 +13771,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_099.png"
   },
   {
     "id": "word.shopping.thuc-pham-dong-lanh",
@@ -13764,7 +13783,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_100.png"
   },
   {
     "id": "word.shopping.do-an-lien",
@@ -13775,7 +13795,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_101.png"
   },
   {
     "id": "word.shopping.thuc-pham-tuoi",
@@ -13786,7 +13807,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_102.png"
   },
   {
     "id": "word.shopping.kiem-tra-han-su-dung",
@@ -13963,7 +13985,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_104.png"
   },
   {
     "id": "word.shopping.giao-sang-som",
@@ -13974,7 +13997,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/korean_life/korean_life_093.png"
   },
   {
     "id": "word.shopping.dang-ky-tra-hang",
@@ -14040,7 +14064,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_105.png"
   },
   {
     "id": "word.shopping.phong-thu-do",
@@ -14109,7 +14134,8 @@
     "vietnamesePronunciation": "",
     "category": "쇼핑",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/shopping/shopping_075.png"
   },
   {
     "id": "word.shopping.goi-qua",
