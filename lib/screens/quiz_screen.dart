@@ -20,9 +20,14 @@ class QuizRound {
 class QuizQuestionGenerator {
   QuizQuestionGenerator({Random? random}) : _random = random ?? Random();
 
+  static const _wrongOptionCount = 3;
   final Random _random;
 
-  QuizRound? createRound(List<Word> words, LearningDirection direction) {
+  QuizRound? createRound(
+    List<Word> words,
+    LearningDirection direction, {
+    Iterable<Word>? allWords,
+  }) {
     final candidates = words
         .where(
           (word) =>
@@ -33,13 +38,44 @@ class QuizQuestionGenerator {
     final uniqueAnswers = candidates
         .map((word) => word.answerText(direction).trim())
         .toSet();
-    if (uniqueAnswers.length < 4) {
+    if (uniqueAnswers.length <= _wrongOptionCount) {
       return null;
     }
 
-    final question = candidates[_random.nextInt(candidates.length)];
-    final wrongOptions = _wrongOptionsFor(question, candidates, direction);
-    final options = <Word>[question, ...wrongOptions.take(3)]..shuffle(_random);
+    final answersByQuestion = <String, Set<String>>{};
+    // Include translations from the full catalog even when the word has no image.
+    for (final word in candidates.followedBy(allWords ?? const <Word>[])) {
+      final question = word.questionText(direction).trim();
+      final answer = word.answerText(direction).trim();
+      if (question.isNotEmpty && answer.isNotEmpty) {
+        answersByQuestion.putIfAbsent(question, () => <String>{}).add(answer);
+      }
+    }
+
+    final blockedAnswerCounts = answersByQuestion.map(
+      (question, answers) =>
+          MapEntry(question, answers.where(uniqueAnswers.contains).length),
+    );
+    final playableQuestions = candidates.where((word) {
+      final question = word.questionText(direction).trim();
+      return uniqueAnswers.length - blockedAnswerCounts[question]! >=
+          _wrongOptionCount;
+    }).toList();
+    if (playableQuestions.isEmpty) {
+      return null;
+    }
+
+    final question =
+        playableQuestions[_random.nextInt(playableQuestions.length)];
+    final registeredAnswers =
+        answersByQuestion[question.questionText(direction).trim()]!;
+    final wrongOptions = _wrongOptionsFor(
+      question,
+      candidates,
+      direction,
+      registeredAnswers,
+    );
+    final options = <Word>[question, ...wrongOptions]..shuffle(_random);
 
     return QuizRound(
       question: question,
@@ -51,8 +87,9 @@ class QuizQuestionGenerator {
     Word question,
     List<Word> candidates,
     LearningDirection direction,
+    Set<String> registeredAnswers,
   ) {
-    final selectedAnswers = <String>{question.answerText(direction).trim()};
+    final selectedAnswers = <String>{...registeredAnswers};
     final categoryOptions =
         candidates
             .where(
@@ -74,14 +111,14 @@ class QuizQuestionGenerator {
     }
 
     for (final word in categoryOptions) {
-      if (wrongOptions.length == 3) {
+      if (wrongOptions.length == _wrongOptionCount) {
         return wrongOptions;
       }
       addOption(word);
     }
 
     for (final word in allOptions) {
-      if (wrongOptions.length == 3) {
+      if (wrongOptions.length == _wrongOptionCount) {
         return wrongOptions;
       }
       addOption(word);
@@ -155,7 +192,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 ),
                 const SizedBox(height: 12),
                 Text(
-                  question.questionText(widget.direction),
+                  question.questionText(widget.direction).trim(),
                   style: Theme.of(
                     context,
                   ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
@@ -190,7 +227,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 vertical: 8,
               ),
               title: Text(
-                option.answerText(widget.direction),
+                option.answerText(widget.direction).trim(),
                 style: const TextStyle(fontWeight: FontWeight.w600),
               ),
               trailing: isAnswered && isCorrect
@@ -221,8 +258,12 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   void _makeQuestion() {
-    final words = context.read<AppState>().words;
-    final round = _questionGenerator.createRound(words, widget.direction);
+    final appState = context.read<AppState>();
+    final round = _questionGenerator.createRound(
+      appState.words,
+      widget.direction,
+      allWords: appState.allWords,
+    );
 
     setState(() {
       _hasEnoughQuestions = round != null;
