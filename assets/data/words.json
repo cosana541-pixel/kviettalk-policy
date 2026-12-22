@@ -2154,6 +2154,7 @@
   },
   {
     "id": "word.shopping.the",
+    "imagePath": "assets/images/shopping/shopping_106.png",
     "korean": "카드",
     "vietnamese": "Thẻ",
     "koreanPronunciation": "카드",
@@ -11462,6 +11463,7 @@
   },
   {
     "id": "word.shopping.dia-chi-giao-hang",
+    "imagePath": "assets/images/shopping/shopping_107.png",
     "korean": "배송지",
     "vietnamese": "Địa chỉ giao hàng",
     "koreanPronunciation": "배송지",
@@ -13717,6 +13719,7 @@
   },
   {
     "id": "word.shopping.do-dung-sinh-hoat",
+    "imagePath": "assets/images/shopping/shopping_108.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "생활용품",
     "vietnamese": "Đồ dùng sinh hoạt",
@@ -13812,6 +13815,7 @@
   },
   {
     "id": "word.shopping.kiem-tra-han-su-dung",
+    "imagePath": "assets/images/shopping/shopping_109.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "유통기한 확인",
     "vietnamese": "Kiểm tra hạn sử dụng",
@@ -13834,6 +13838,7 @@
   },
   {
     "id": "word.shopping.hang-ban-theo-goi",
+    "imagePath": "assets/images/shopping/shopping_110.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "묶음 상품",
     "vietnamese": "Hàng bán theo gói",
@@ -13845,6 +13850,7 @@
   },
   {
     "id": "word.shopping.san-pham-khuyen-mai",
+    "imagePath": "assets/images/shopping/shopping_111.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "행사 상품",
     "vietnamese": "Sản phẩm khuyến mãi",
@@ -13856,6 +13862,7 @@
   },
   {
     "id": "word.shopping.hang-mau",
+    "imagePath": "assets/images/shopping/shopping_112.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "샘플",
     "vietnamese": "Hàng mẫu",
@@ -13890,6 +13897,7 @@
   },
   {
     "id": "word.shopping.thanh-toan-xong",
+    "imagePath": "assets/images/shopping/shopping_113.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "결제 완료",
     "vietnamese": "Thanh toán xong",
@@ -13901,6 +13909,7 @@
   },
   {
     "id": "word.shopping.duyet-the",
+    "imagePath": "assets/images/shopping/shopping_114.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "카드 승인",
     "vietnamese": "Duyệt thẻ",
@@ -13912,6 +13921,7 @@
   },
   {
     "id": "word.shopping.huy-thanh-toan",
+    "imagePath": "assets/images/shopping/shopping_115.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "결제 취소",
     "vietnamese": "Hủy thanh toán",
@@ -13945,6 +13955,7 @@
   },
   {
     "id": "word.shopping.dat-hang-online",
+    "imagePath": "assets/images/shopping/shopping_116.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "온라인 주문",
     "vietnamese": "Đặt hàng online",
@@ -13956,6 +13967,7 @@
   },
   {
     "id": "word.shopping.dat-qua-ung-dung",
+    "imagePath": "assets/images/shopping/shopping_117.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "앱 주문",
     "vietnamese": "Đặt qua ứng dụng",
@@ -14105,6 +14117,7 @@
   },
   {
     "id": "word.shopping.hoa-don-tien-mat",
+    "imagePath": "assets/images/shopping/shopping_118.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "현금영수증",
     "vietnamese": "Hóa đơn tiền mặt",
@@ -14116,6 +14129,7 @@
   },
   {
     "id": "word.shopping.nhap-so-dien-thoai",
+    "imagePath": "assets/images/shopping/shopping_119.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "휴대폰 번호 입력",
     "vietnamese": "Nhập số điện thoại",
