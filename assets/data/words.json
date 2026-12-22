@@ -1375,6 +1375,7 @@
   },
   {
     "id": "word.emotion.khong-thich",
+    "imagePath": "assets/images/emotion/emotion_003.png",
     "korean": "싫어요",
     "vietnamese": "Không thích",
     "koreanPronunciation": "시러요",
@@ -1383,6 +1384,7 @@
   },
   {
     "id": "word.emotion.vui",
+    "imagePath": "assets/images/emotion/emotion_001.png",
     "korean": "기뻐요",
     "vietnamese": "Vui",
     "koreanPronunciation": "기뻐요",
@@ -1391,6 +1393,7 @@
   },
   {
     "id": "word.emotion.buon",
+    "imagePath": "assets/images/emotion/emotion_002.png",
     "korean": "슬퍼요",
     "vietnamese": "Buồn",
     "koreanPronunciation": "슬퍼요",
@@ -1447,6 +1450,7 @@
   },
   {
     "id": "word.emotion.toi-yeu-ban",
+    "imagePath": "assets/images/emotion/emotion_004.png",
     "korean": "사랑해요",
     "vietnamese": "Tôi yêu bạn",
     "koreanPronunciation": "사랑해요",
@@ -2218,6 +2222,7 @@
   },
   {
     "id": "word.emotion.tuc-gian",
+    "imagePath": "assets/images/emotion/emotion_005.png",
     "korean": "화나요",
     "vietnamese": "Tức giận",
     "koreanPronunciation": "화나요",
@@ -2228,6 +2233,7 @@
   },
   {
     "id": "word.emotion.lo-lang",
+    "imagePath": "assets/images/emotion/emotion_006.png",
     "korean": "걱정돼요",
     "vietnamese": "Lo lắng",
     "koreanPronunciation": "걱정돼요",
@@ -2238,6 +2244,7 @@
   },
   {
     "id": "word.emotion.so",
+    "imagePath": "assets/images/emotion/emotion_007.png",
     "korean": "무서워요",
     "vietnamese": "Sợ",
     "koreanPronunciation": "무서워요",
@@ -2248,6 +2255,7 @@
   },
   {
     "id": "word.emotion.ngac-nhien",
+    "imagePath": "assets/images/emotion/emotion_008.png",
     "korean": "놀랐어요",
     "vietnamese": "Ngạc nhiên",
     "koreanPronunciation": "놀랐어요",
@@ -2268,6 +2276,7 @@
   },
   {
     "id": "word.emotion.chan",
+    "imagePath": "assets/images/emotion/emotion_009.png",
     "korean": "지루해요",
     "vietnamese": "Chán",
     "koreanPronunciation": "지루해요",
@@ -2278,6 +2287,7 @@
   },
   {
     "id": "word.emotion.thoai-mai",
+    "imagePath": "assets/images/emotion/emotion_010.png",
     "korean": "편해요",
     "vietnamese": "Thoải mái",
     "koreanPronunciation": "편해요",
@@ -10770,6 +10780,7 @@
   },
   {
     "id": "word.emotion.toi-met",
+    "imagePath": "assets/images/emotion/emotion_011.png",
     "korean": "피곤해요",
     "vietnamese": "Tôi mệt",
     "koreanPronunciation": "피곤해요",
@@ -10780,6 +10791,7 @@
   },
   {
     "id": "word.emotion.toi-buon-ngu",
+    "imagePath": "assets/images/emotion/emotion_012.png",
     "korean": "졸려요",
     "vietnamese": "Tôi buồn ngủ",
     "koreanPronunciation": "졸려요",
@@ -10790,6 +10802,7 @@
   },
   {
     "id": "word.emotion.toi-co-don",
+    "imagePath": "assets/images/emotion/emotion_013.png",
     "korean": "외로워요",
     "vietnamese": "Tôi cô đơn",
     "koreanPronunciation": "외로워요",
@@ -10860,6 +10873,7 @@
   },
   {
     "id": "word.emotion.toi-xau-ho",
+    "imagePath": "assets/images/emotion/emotion_014.png",
     "korean": "부끄러워요",
     "vietnamese": "Tôi xấu hổ",
     "koreanPronunciation": "부끄러워요",
@@ -10890,6 +10904,7 @@
   },
   {
     "id": "word.emotion.toi-yen-tam",
+    "imagePath": "assets/images/emotion/emotion_015.png",
     "korean": "안심했어요",
     "vietnamese": "Tôi yên tâm",
     "koreanPronunciation": "안심했어요",
@@ -10940,6 +10955,7 @@
   },
   {
     "id": "word.emotion.toi-tu-hao",
+    "imagePath": "assets/images/emotion/emotion_016.png",
     "korean": "자랑스러워요",
     "vietnamese": "Tôi tự hào",
     "koreanPronunciation": "자랑스러워요",

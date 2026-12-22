@@ -71,6 +71,7 @@ flutter:
     - assets/images/conversation/
     - assets/images/company/
     - assets/images/drink/
+    - assets/images/emotion/
     - assets/images/food/
     - assets/images/hotel/
     - assets/images/hospital/
