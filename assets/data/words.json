@@ -2217,6 +2217,7 @@
     "koreanPronunciation": "행복해요",
     "vietnamesePronunciation": "하잉 푹",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_017.png",
     "needsReview": true,
     "reviewNote": "원어민 최종 검수 권장"
   },
@@ -2271,6 +2272,7 @@
     "koreanPronunciation": "재미있어요",
     "vietnamesePronunciation": "투 비",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_018.png",
     "needsReview": true,
     "reviewNote": "원어민 최종 검수 권장"
   },
@@ -2303,6 +2305,7 @@
     "koreanPronunciation": "불편해요",
     "vietnamesePronunciation": "콩 토아이 마이",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_019.png",
     "needsReview": true,
     "reviewNote": "원어민 최종 검수 권장"
   },
@@ -2313,6 +2316,7 @@
     "koreanPronunciation": "그리워요",
     "vietnamesePronunciation": "녀",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_020.png",
     "needsReview": true,
     "reviewNote": "원어민 최종 검수 권장"
   },
@@ -10735,6 +10739,7 @@
     "koreanPronunciation": "기뻐요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_001.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10745,6 +10750,7 @@
     "koreanPronunciation": "슬퍼요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_002.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10755,6 +10761,7 @@
     "koreanPronunciation": "화나요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_005.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10765,6 +10772,7 @@
     "koreanPronunciation": "무서워요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_007.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10775,6 +10783,7 @@
     "koreanPronunciation": "걱정돼요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_006.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10818,6 +10827,7 @@
     "koreanPronunciation": "편해요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_010.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10838,6 +10848,7 @@
     "koreanPronunciation": "재미없어요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_021.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10858,6 +10869,7 @@
     "koreanPronunciation": "행복해요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_017.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10868,6 +10880,7 @@
     "koreanPronunciation": "놀랐어요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_008.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10889,6 +10902,7 @@
     "koreanPronunciation": "답답해요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_022.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10899,6 +10913,7 @@
     "koreanPronunciation": "긴장돼요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_023.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10920,6 +10935,7 @@
     "koreanPronunciation": "그리워요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_020.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10930,6 +10946,7 @@
     "koreanPronunciation": "실망했어요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_024.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10940,6 +10957,7 @@
     "koreanPronunciation": "감동했어요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_025.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10950,6 +10968,7 @@
     "koreanPronunciation": "심심해요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_026.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
