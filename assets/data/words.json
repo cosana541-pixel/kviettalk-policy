@@ -4014,6 +4014,7 @@
   },
   {
     "id": "word.shopping.thu-ngan",
+    "imagePath": "assets/images/shopping/shopping_081.png",
     "korean": "계산원",
     "vietnamese": "Thu ngân",
     "koreanPronunciation": "계산원",
@@ -6139,6 +6140,7 @@
   },
   {
     "id": "word.shopping.thanh-toan-bang-the",
+    "imagePath": "assets/images/shopping/shopping_082.png",
     "korean": "카드 결제",
     "vietnamese": "Thanh toán bằng thẻ",
     "koreanPronunciation": "카드 결제",
@@ -6289,6 +6291,7 @@
   },
   {
     "id": "word.shopping.the-thanh-vien",
+    "imagePath": "assets/images/korean_life/korean_life_099.webp",
     "korean": "회원 카드",
     "vietnamese": "Thẻ thành viên",
     "koreanPronunciation": "회원 카드",
@@ -11414,6 +11417,7 @@
   },
   {
     "id": "word.shopping.gio-mua-hang-c8cb95f5",
+    "imagePath": "assets/images/shopping/shopping_012.png",
     "korean": "장바구니",
     "vietnamese": "Giỏ mua hàng",
     "koreanPronunciation": "장바구니",
@@ -14040,6 +14044,7 @@
   },
   {
     "id": "word.shopping.phong-thu-do",
+    "imagePath": "assets/images/shopping/shopping_083.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "피팅룸",
     "vietnamese": "Phòng thử đồ",
@@ -14051,6 +14056,7 @@
   },
   {
     "id": "word.shopping.hang-cho-thanh-toan",
+    "imagePath": "assets/images/shopping/shopping_084.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "계산 줄",
     "vietnamese": "Hàng chờ thanh toán",
@@ -14062,6 +14068,7 @@
   },
   {
     "id": "word.shopping.quay-tu-thanh-toan",
+    "imagePath": "assets/images/korean_life/korean_life_086.webp",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "셀프 계산대",
     "vietnamese": "Quầy tự thanh toán",
@@ -14106,6 +14113,7 @@
   },
   {
     "id": "word.shopping.goi-qua",
+    "imagePath": "assets/images/shopping/shopping_085.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "선물 포장",
     "vietnamese": "Gói quà",
