@@ -1371,7 +1371,8 @@
     "vietnamese": "Tốt",
     "koreanPronunciation": "조아요",
     "vietnamesePronunciation": "똣",
-    "category": "감정"
+    "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_027.png"
   },
   {
     "id": "word.emotion.khong-thich",
@@ -1406,7 +1407,8 @@
     "vietnamese": "Không sao",
     "koreanPronunciation": "괜차나요",
     "vietnamesePronunciation": "콩 사오",
-    "category": "감정"
+    "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_028.png"
   },
   {
     "id": "word.daily.hom-nay",
@@ -10838,6 +10840,7 @@
     "koreanPronunciation": "불편해요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_029.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -10859,6 +10862,7 @@
     "koreanPronunciation": "좋아요",
     "vietnamesePronunciation": "",
     "category": "감정",
+    "imagePath": "assets/images/emotion/emotion_027.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
