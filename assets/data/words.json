@@ -3414,6 +3414,7 @@
     "koreanPronunciation": "접수",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_117.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -3435,6 +3436,7 @@
     "koreanPronunciation": "보험",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_118.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -3445,6 +3447,7 @@
     "koreanPronunciation": "증상",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_119.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -3488,6 +3491,7 @@
     "koreanPronunciation": "하루 세 번",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_120.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -3498,6 +3502,7 @@
     "koreanPronunciation": "식후",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_121.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -4282,6 +4287,7 @@
     "koreanPronunciation": "검사",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_134.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -4303,6 +4309,7 @@
     "koreanPronunciation": "예약 접수",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_122.png",
     "needsReview": true,
     "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
   },
@@ -5732,6 +5739,7 @@
     "koreanPronunciation": "접수",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_117.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -5775,6 +5783,7 @@
     "koreanPronunciation": "목이 아파요",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_106.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -5807,6 +5816,7 @@
     "koreanPronunciation": "속이 안 좋아요",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_123.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -5828,6 +5838,7 @@
     "koreanPronunciation": "예약했어요",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_124.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -5838,6 +5849,7 @@
     "koreanPronunciation": "보험이 있어요",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_125.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -5848,6 +5860,7 @@
     "koreanPronunciation": "처방전 주세요",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_126.png",
     "needsReview": true,
     "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13321,6 +13334,7 @@
     "koreanPronunciation": "진료과",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_127.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13332,6 +13346,7 @@
     "koreanPronunciation": "접수 번호",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_135.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13343,6 +13358,7 @@
     "koreanPronunciation": "대기 번호",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_136.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13377,6 +13393,7 @@
     "koreanPronunciation": "본인 부담금",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_128.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13388,6 +13405,7 @@
     "koreanPronunciation": "진료비",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_129.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13506,6 +13524,7 @@
     "koreanPronunciation": "재진",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_131.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13517,6 +13536,7 @@
     "koreanPronunciation": "초진",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_130.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13599,6 +13619,7 @@
     "koreanPronunciation": "마취",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_137.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13669,6 +13690,7 @@
     "koreanPronunciation": "염증",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_138.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13680,6 +13702,7 @@
     "koreanPronunciation": "감염",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_139.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13725,6 +13748,7 @@
     "koreanPronunciation": "설사",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_132.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
@@ -13736,6 +13760,7 @@
     "koreanPronunciation": "변비",
     "vietnamesePronunciation": "",
     "category": "병원",
+    "imagePath": "assets/images/hospital/hospital_133.png",
     "needsReview": true,
     "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
   },
