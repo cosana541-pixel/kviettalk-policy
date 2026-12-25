@@ -2385,7 +2385,8 @@
     "vietnamesePronunciation": "다우 붕",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_065.png"
   },
   {
     "id": "word.hospital.dau-dau-254ef7e5",
@@ -2395,7 +2396,8 @@
     "vietnamesePronunciation": "다우 더우",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_064.png"
   },
   {
     "id": "word.hospital.di-ung",
@@ -3423,7 +3425,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_093.png"
   },
   {
     "id": "word.hospital.bao-hiem",
@@ -3453,7 +3456,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_106.png"
   },
   {
     "id": "word.hospital.dau-rang",
@@ -4202,7 +4206,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_070.png"
   },
   {
     "id": "word.hospital.buon-non",
@@ -4212,7 +4217,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_108.png"
   },
   {
     "id": "word.hospital.vet-thuong",
@@ -4233,7 +4239,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_081.png"
   },
   {
     "id": "word.hospital.bang-ca-nhan-4de732fb",
@@ -4243,7 +4250,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_052.png"
   },
   {
     "id": "word.hospital.nhiet-ke",
@@ -4264,7 +4272,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_082.png"
   },
   {
     "id": "word.hospital.xet-nghiem",
@@ -5777,7 +5786,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_107.png"
   },
   {
     "id": "word.hospital.toi-chong-mat",
@@ -5787,7 +5797,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_070.png"
   },
   {
     "id": "word.hospital.toi-kho-chiu-trong-bung",
@@ -5807,7 +5818,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_071.png"
   },
   {
     "id": "word.hospital.toi-da-dat-lich",
@@ -5847,7 +5859,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_046.png"
   },
   {
     "id": "word.hospital.chup-x-quang",
@@ -5868,7 +5881,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_083.png"
   },
   {
     "id": "word.hospital.nhiet-do-co-the",
@@ -5878,7 +5892,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_084.png"
   },
   {
     "id": "word.hospital.khoa-noi",
@@ -5888,7 +5903,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_094.png"
   },
   {
     "id": "word.hospital.nha-khoa",
@@ -5920,7 +5936,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_095.png"
   },
   {
     "id": "word.hospital.khoa-nhi",
@@ -5930,7 +5947,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_096.png"
   },
   {
     "id": "word.hospital.khoa-san-phu",
@@ -5940,7 +5958,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_097.png"
   },
   {
     "id": "word.hospital.khoa-chinh-hinh",
@@ -5950,7 +5969,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_098.png"
   },
   {
     "id": "word.hospital.khoa-tai-mui-hong",
@@ -5960,7 +5980,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_099.png"
   },
   {
     "id": "word.pharmacy.duoc-si",
@@ -13334,7 +13355,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_085.png"
   },
   {
     "id": "word.hospital.the-bao-hiem-y-te",
@@ -13378,7 +13400,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_100.png"
   },
   {
     "id": "word.hospital.phong-xu-tri",
@@ -13389,7 +13412,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_101.png"
   },
   {
     "id": "word.hospital.phong-lay-mau",
@@ -13400,7 +13424,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_086.png"
   },
   {
     "id": "word.hospital.phong-xet-nghiem",
@@ -13422,7 +13447,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_087.png"
   },
   {
     "id": "word.hospital.dien-tam-do",
@@ -13433,7 +13459,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_088.png"
   },
   {
     "id": "word.hospital.xet-nghiem-nuoc-tieu",
@@ -13444,7 +13471,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_089.png"
   },
   {
     "id": "word.hospital.xet-nghiem-mau",
@@ -13455,7 +13483,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_090.png"
   },
   {
     "id": "word.hospital.kiem-tra-ket-qua",
@@ -13466,7 +13495,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_091.png"
   },
   {
     "id": "word.hospital.tai-kham",
@@ -13499,7 +13529,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_102.png"
   },
   {
     "id": "word.hospital.xuat-vien",
@@ -13510,7 +13541,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_103.png"
   },
   {
     "id": "word.hospital.phong-benh",
@@ -13521,7 +13553,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_104.png"
   },
   {
     "id": "word.hospital.nguoi-giam-ho",
@@ -13543,7 +13576,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_105.png"
   },
   {
     "id": "word.hospital.phong-phau-thuat",
@@ -13577,7 +13611,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_092.png"
   },
   {
     "id": "word.hospital.sung",
@@ -13588,7 +13623,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_110.png"
   },
   {
     "id": "word.hospital.vet-bam",
@@ -13610,7 +13646,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_111.png"
   },
   {
     "id": "word.hospital.phat-ban",
@@ -13621,7 +13658,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_112.png"
   },
   {
     "id": "word.hospital.viem",
@@ -13665,7 +13703,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_113.png"
   },
   {
     "id": "word.hospital.bong",
@@ -13709,7 +13748,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_109.png"
   },
   {
     "id": "word.hospital.toi-kho-tho",
@@ -13720,7 +13760,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_115.png"
   },
   {
     "id": "word.hospital.toi-tuc-nguc",
@@ -13731,7 +13772,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_116.png"
   },
   {
     "id": "word.hospital.toi-bi-chay-mau",
@@ -13742,7 +13784,8 @@
     "vietnamesePronunciation": "",
     "category": "병원",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/hospital/hospital_114.png"
   },
   {
     "id": "word.shopping.di-mua-do",
