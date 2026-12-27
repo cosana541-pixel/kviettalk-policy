@@ -4989,7 +4989,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_202.png"
   },
   {
     "id": "word.fruit.hong",
@@ -5043,7 +5044,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_203.png"
   },
   {
     "id": "word.fruit.xoai",
@@ -5075,7 +5077,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_204.png"
   },
   {
     "id": "word.fruit.kiwi",
@@ -5140,7 +5143,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_205.png"
   },
   {
     "id": "word.fruit.sung",
@@ -5150,7 +5154,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_206.png"
   },
   {
     "id": "word.fruit.tao-tau",
@@ -5160,7 +5165,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_207.png"
   },
   {
     "id": "word.fruit.thanh-yen",
@@ -5190,7 +5196,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_210.png"
   },
   {
     "id": "word.fruit.vai",
@@ -5200,7 +5207,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_211.png"
   },
   {
     "id": "word.fruit.thanh-long",
@@ -5210,7 +5218,8 @@
     "vietnamesePronunciation": "",
     "category": "과일",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_212.png"
   },
   {
     "id": "word.vegetable.rau-diep",
