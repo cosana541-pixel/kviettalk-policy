@@ -12560,6 +12560,7 @@
   },
   {
     "id": "word.home.khoa-cua-dien-tu",
+    "imagePath": "assets/images/home/home_081.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "도어락",
     "vietnamese": "Khóa cửa điện tử",
@@ -12571,6 +12572,7 @@
   },
   {
     "id": "word.home.chuong-cua",
+    "imagePath": "assets/images/home/home_082.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "초인종",
     "vietnamese": "Chuông cửa",
@@ -12628,6 +12630,7 @@
   },
   {
     "id": "word.home.cong-tac-den",
+    "imagePath": "assets/images/home/home_083.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "전등 스위치",
     "vietnamese": "Công tắc đèn",
@@ -12639,6 +12642,7 @@
   },
   {
     "id": "word.home.o-cam-dien",
+    "imagePath": "assets/images/home/home_084.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "콘센트",
     "vietnamese": "Ổ cắm điện",
@@ -12650,6 +12654,7 @@
   },
   {
     "id": "word.home.bo-phat-wi-fi",
+    "imagePath": "assets/images/company/company_036.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "인터넷 공유기",
     "vietnamese": "Bộ phát Wi-Fi",
@@ -12661,6 +12666,7 @@
   },
   {
     "id": "word.home.dieu-khien-tu-xa",
+    "imagePath": "assets/images/home/home_085.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "리모컨",
     "vietnamese": "Điều khiển từ xa",
@@ -12743,6 +12749,7 @@
   },
   {
     "id": "word.home.khoa-cua-so",
+    "imagePath": "assets/images/home/home_086.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "창문 잠금장치",
     "vietnamese": "Khóa cửa sổ",
@@ -12754,6 +12761,7 @@
   },
   {
     "id": "word.home.luoi-chong-muoi",
+    "imagePath": "assets/images/home/home_087.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "방충망",
     "vietnamese": "Lưới chống muỗi",
@@ -12789,6 +12797,7 @@
   },
   {
     "id": "word.home.gia-phoi-do",
+    "imagePath": "assets/images/home/home_088.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "빨래건조대",
     "vietnamese": "Giá phơi đồ",
@@ -12845,6 +12854,7 @@
   },
   {
     "id": "word.home.choi",
+    "imagePath": "assets/images/home/home_089.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "빗자루",
     "vietnamese": "Chổi",
@@ -12856,6 +12866,7 @@
   },
   {
     "id": "word.home.do-hot-rac",
+    "imagePath": "assets/images/home/home_090.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "쓰레받기",
     "vietnamese": "Đồ hót rác",
@@ -12867,6 +12878,7 @@
   },
   {
     "id": "word.home.tui-rac-theo-quy-dinh",
+    "imagePath": "assets/images/korean_life/korean_life_019.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "종량제 봉투",
     "vietnamese": "Túi rác theo quy định",

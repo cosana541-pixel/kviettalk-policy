@@ -72,7 +72,7 @@ void main() {
         'checks every ambiguous prompt with current and all-image pools',
         () {
           expect(catalog, hasLength(2066));
-          expect(imageBacked, hasLength(1436));
+          expect(imageBacked, hasLength(1448));
           expect(ambiguous, hasLength(direction == _koVi ? 40 : 43));
           var currentQuestions = 0;
           var allImageQuestions = 0;
@@ -100,7 +100,7 @@ void main() {
               allImageQuestions++;
             }
           }
-          expect(currentQuestions, direction == _koVi ? 41 : 46);
+          expect(currentQuestions, direction == _koVi ? 41 : 48);
           expect(allImageQuestions, direction == _koVi ? 80 : 87);
         },
       );
