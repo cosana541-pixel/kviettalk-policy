@@ -5240,7 +5240,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_213.png"
   },
   {
     "id": "word.vegetable.cai-thao",
@@ -5261,7 +5262,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_214.png"
   },
   {
     "id": "word.vegetable.rau-bina",
@@ -5293,7 +5295,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_215.png"
   },
   {
     "id": "word.vegetable.dua-leo",
@@ -5334,7 +5337,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_218.png"
   },
   {
     "id": "word.vegetable.ca-rot",
@@ -5377,7 +5381,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_219.png"
   },
   {
     "id": "word.vegetable.nam-huong",
@@ -5387,7 +5392,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_220.png"
   },
   {
     "id": "word.vegetable.nam-kim-cham",
@@ -5397,7 +5403,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_221.png"
   },
   {
     "id": "word.vegetable.bong-cai-xanh",
@@ -5460,7 +5467,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_224.png"
   },
   {
     "id": "word.vegetable.dau-do-tay",
@@ -5470,7 +5478,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_225.png"
   },
   {
     "id": "word.vegetable.he",
@@ -5480,7 +5489,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_226.png"
   },
   {
     "id": "word.vegetable.rau-can-nuoc",
@@ -5490,7 +5500,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_227.png"
   },
   {
     "id": "word.vegetable.cai-cuc",
@@ -5500,7 +5511,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_228.png"
   },
   {
     "id": "word.vegetable.cu-sen",
@@ -5510,7 +5522,8 @@
     "vietnamesePronunciation": "",
     "category": "채소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_229.png"
   },
   {
     "id": "word.transport.the-xe-buyt",
