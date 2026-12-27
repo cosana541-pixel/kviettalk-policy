@@ -1335,6 +1335,7 @@
   },
   {
     "id": "word.shopping.bao-nhieu-tien",
+    "imagePath": "assets/images/shopping/shopping_123.png",
     "korean": "얼마예요?",
     "vietnamese": "Bao nhiêu tiền?",
     "koreanPronunciation": "얼마예요",
@@ -1343,6 +1344,7 @@
   },
   {
     "id": "word.shopping.dat-qua",
+    "imagePath": "assets/images/shopping/shopping_122.png",
     "korean": "비싸요",
     "vietnamese": "Đắt quá",
     "koreanPronunciation": "비싸요",
@@ -1351,6 +1353,7 @@
   },
   {
     "id": "word.shopping.giam-gia-cho-toi",
+    "imagePath": "assets/images/shopping/shopping_124.png",
     "korean": "싸게 해 주세요",
     "vietnamese": "Giảm giá cho tôi",
     "koreanPronunciation": "싸게 해 주세요",
@@ -1359,6 +1362,7 @@
   },
   {
     "id": "word.shopping.cho-toi-cai-nay",
+    "imagePath": "assets/images/shopping/shopping_138.png",
     "korean": "이거 주세요",
     "vietnamese": "Cho tôi cái này",
     "koreanPronunciation": "이거 주세요",
@@ -2129,6 +2133,7 @@
   },
   {
     "id": "word.shopping.cai-nho",
+    "imagePath": "assets/images/shopping/shopping_131.png",
     "korean": "작은 것",
     "vietnamese": "Cái nhỏ",
     "koreanPronunciation": "작은 것",
@@ -2139,6 +2144,7 @@
   },
   {
     "id": "word.shopping.cai-lon",
+    "imagePath": "assets/images/shopping/shopping_132.png",
     "korean": "큰 것",
     "vietnamese": "Cái lớn",
     "koreanPronunciation": "큰 것",
@@ -3112,6 +3118,7 @@
   },
   {
     "id": "word.shopping.gia",
+    "imagePath": "assets/images/shopping/shopping_120.png",
     "korean": "가격",
     "vietnamese": "Giá",
     "koreanPronunciation": "가격",
@@ -3132,6 +3139,7 @@
   },
   {
     "id": "word.shopping.re",
+    "imagePath": "assets/images/shopping/shopping_121.png",
     "korean": "싸요",
     "vietnamese": "Rẻ",
     "koreanPronunciation": "싸요",
@@ -4073,6 +4081,7 @@
   },
   {
     "id": "word.shopping.diem-tich-luy",
+    "imagePath": "assets/images/shopping/shopping_125.png",
     "korean": "포인트",
     "vietnamese": "Điểm tích lũy",
     "koreanPronunciation": "포인트",
@@ -4083,6 +4092,7 @@
   },
   {
     "id": "word.shopping.hang-moi-06330f4d",
+    "imagePath": "assets/images/shopping/shopping_127.png",
     "korean": "새 제품",
     "vietnamese": "Hàng mới",
     "koreanPronunciation": "새 제품",
@@ -4093,6 +4103,7 @@
   },
   {
     "id": "word.shopping.do-cu",
+    "imagePath": "assets/images/shopping/shopping_128.png",
     "korean": "중고",
     "vietnamese": "Đồ cũ",
     "koreanPronunciation": "중고",
@@ -4103,6 +4114,7 @@
   },
   {
     "id": "word.shopping.het-hang",
+    "imagePath": "assets/images/shopping/shopping_129.png",
     "korean": "품절",
     "vietnamese": "Hết hàng",
     "koreanPronunciation": "품절",
@@ -6236,6 +6248,7 @@
   },
   {
     "id": "word.shopping.nho",
+    "imagePath": "assets/images/shopping/shopping_133.png",
     "korean": "작아요",
     "vietnamese": "Nhỏ",
     "koreanPronunciation": "작아요",
@@ -6246,6 +6259,7 @@
   },
   {
     "id": "word.shopping.lon",
+    "imagePath": "assets/images/shopping/shopping_134.png",
     "korean": "커요",
     "vietnamese": "Lớn",
     "koreanPronunciation": "커요",
@@ -6256,6 +6270,7 @@
   },
   {
     "id": "word.shopping.dat",
+    "imagePath": "assets/images/shopping/shopping_122.png",
     "korean": "비싸요",
     "vietnamese": "Đắt",
     "koreanPronunciation": "비싸요",
@@ -6276,6 +6291,7 @@
   },
   {
     "id": "word.shopping.co-mau-khac-khong",
+    "imagePath": "assets/images/shopping/shopping_135.png",
     "korean": "다른 색 있어요?",
     "vietnamese": "Có màu khác không?",
     "koreanPronunciation": "다른 색 있어요?",
@@ -6286,6 +6302,7 @@
   },
   {
     "id": "word.shopping.co-co-lon-hon-khong",
+    "imagePath": "assets/images/shopping/shopping_136.png",
     "korean": "더 큰 사이즈 있어요?",
     "vietnamese": "Có cỡ lớn hơn không?",
     "koreanPronunciation": "더 큰 사이즈 있어요?",
@@ -6296,6 +6313,7 @@
   },
   {
     "id": "word.shopping.co-co-nho-hon-khong",
+    "imagePath": "assets/images/shopping/shopping_137.png",
     "korean": "더 작은 사이즈 있어요?",
     "vietnamese": "Có cỡ nhỏ hơn không?",
     "koreanPronunciation": "더 작은 사이즈 있어요?",
@@ -6306,6 +6324,7 @@
   },
   {
     "id": "word.shopping.toi-lay-cai-nay",
+    "imagePath": "assets/images/shopping/shopping_139.png",
     "korean": "이걸로 할게요",
     "vietnamese": "Tôi lấy cái này",
     "koreanPronunciation": "이걸로 할게요",
@@ -6316,6 +6335,7 @@
   },
   {
     "id": "word.shopping.xin-tinh-tien",
+    "imagePath": "assets/images/shopping/shopping_140.png",
     "korean": "계산해 주세요",
     "vietnamese": "Xin tính tiền",
     "koreanPronunciation": "계산해 주세요",
@@ -6336,6 +6356,7 @@
   },
   {
     "id": "word.shopping.toi-khong-can-tui",
+    "imagePath": "assets/images/shopping/shopping_141.png",
     "korean": "봉투 필요 없어요",
     "vietnamese": "Tôi không cần túi",
     "koreanPronunciation": "봉투 필요 없어요",
@@ -6346,6 +6367,7 @@
   },
   {
     "id": "word.shopping.tich-diem",
+    "imagePath": "assets/images/shopping/shopping_126.png",
     "korean": "포인트 적립",
     "vietnamese": "Tích điểm",
     "koreanPronunciation": "포인트 적립",
@@ -11485,6 +11507,7 @@
   },
   {
     "id": "word.shopping.hang-moi-f2cf5902",
+    "imagePath": "assets/images/shopping/shopping_127.png",
     "korean": "새 상품",
     "vietnamese": "Hàng mới",
     "koreanPronunciation": "새 상품",
@@ -11495,6 +11518,7 @@
   },
   {
     "id": "word.shopping.hang-da-qua-su-dung",
+    "imagePath": "assets/images/shopping/shopping_128.png",
     "korean": "중고 상품",
     "vietnamese": "Hàng đã qua sử dụng",
     "koreanPronunciation": "중고 상품",
@@ -11526,6 +11550,7 @@
   },
   {
     "id": "word.shopping.mien-phi-van-chuyen",
+    "imagePath": "assets/images/shopping/shopping_146.png",
     "korean": "무료 배송",
     "vietnamese": "Miễn phí vận chuyển",
     "koreanPronunciation": "무료 배송",
@@ -11547,6 +11572,7 @@
   },
   {
     "id": "word.shopping.ma-don-hang",
+    "imagePath": "assets/images/shopping/shopping_147.png",
     "korean": "주문 번호",
     "vietnamese": "Mã đơn hàng",
     "koreanPronunciation": "주문 번호",
@@ -11557,6 +11583,7 @@
   },
   {
     "id": "word.shopping.toi-muon-doi-hang",
+    "imagePath": "assets/images/shopping/shopping_149.png",
     "korean": "교환하고 싶어요",
     "vietnamese": "Tôi muốn đổi hàng",
     "koreanPronunciation": "교환하고 싶어요",
@@ -11567,6 +11594,7 @@
   },
   {
     "id": "word.shopping.toi-muon-hoan-tien",
+    "imagePath": "assets/images/shopping/shopping_150.png",
     "korean": "환불하고 싶어요",
     "vietnamese": "Tôi muốn hoàn tiền",
     "koreanPronunciation": "환불하고 싶어요",
@@ -11577,6 +11605,7 @@
   },
   {
     "id": "word.shopping.toi-thanh-toan-bang-the",
+    "imagePath": "assets/images/shopping/shopping_142.png",
     "korean": "카드로 할게요",
     "vietnamese": "Tôi thanh toán bằng thẻ",
     "koreanPronunciation": "카드로 할게요",
@@ -11587,6 +11616,7 @@
   },
   {
     "id": "word.shopping.toi-thanh-toan-bang-tien-mat",
+    "imagePath": "assets/images/shopping/shopping_143.png",
     "korean": "현금으로 할게요",
     "vietnamese": "Tôi thanh toán bằng tiền mặt",
     "koreanPronunciation": "현금으로 할게요",
@@ -13934,6 +13964,7 @@
   },
   {
     "id": "word.shopping.xuat-xu",
+    "imagePath": "assets/images/shopping/shopping_153.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "원산지",
     "vietnamese": "Xuất xứ",
@@ -14040,6 +14071,7 @@
   },
   {
     "id": "word.shopping.tra-gop-khong-lai",
+    "imagePath": "assets/images/shopping/shopping_144.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "무이자 할부",
     "vietnamese": "Trả góp không lãi",
@@ -14051,6 +14083,7 @@
   },
   {
     "id": "word.shopping.tra-mot-lan",
+    "imagePath": "assets/images/shopping/shopping_145.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "일시불",
     "vietnamese": "Trả một lần",
@@ -14086,6 +14119,7 @@
   },
   {
     "id": "word.shopping.yeu-cau-giao-hang",
+    "imagePath": "assets/images/shopping/shopping_148.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "배송 요청",
     "vietnamese": "Yêu cầu giao hàng",
@@ -14121,6 +14155,7 @@
   },
   {
     "id": "word.shopping.dang-ky-tra-hang",
+    "imagePath": "assets/images/shopping/shopping_151.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "반품 신청",
     "vietnamese": "Đăng ký trả hàng",
@@ -14132,6 +14167,7 @@
   },
   {
     "id": "word.shopping.tai-khoan-nhan-hoan-tien",
+    "imagePath": "assets/images/shopping/shopping_152.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "환불 계좌",
     "vietnamese": "Tài khoản nhận hoàn tiền",
@@ -14165,6 +14201,7 @@
   },
   {
     "id": "word.shopping.thoi-han-bao-hanh",
+    "imagePath": "assets/images/shopping/shopping_154.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "보증 기간",
     "vietnamese": "Thời hạn bảo hành",
@@ -14284,6 +14321,7 @@
   },
   {
     "id": "word.shopping.nhap-hang-lai",
+    "imagePath": "assets/images/shopping/shopping_130.png",
     "_todo": "TODO: 이미지 asset 추가 필요",
     "korean": "재입고",
     "vietnamese": "Nhập hàng lại",
