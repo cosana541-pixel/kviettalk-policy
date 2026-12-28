@@ -1882,7 +1882,8 @@
     "vietnamesePronunciation": "팃",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_230.png"
   },
   {
     "id": "word.food.ca",
@@ -1892,7 +1893,8 @@
     "vietnamesePronunciation": "까",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_231.png"
   },
   {
     "id": "word.food.thit-ga",
@@ -1968,7 +1970,8 @@
     "vietnamesePronunciation": "짜",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_235.png"
   },
   {
     "id": "word.food.bia",
@@ -1978,7 +1981,8 @@
     "vietnamesePronunciation": "비아",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_236.png"
   },
   {
     "id": "word.food.nuoc-ep",
@@ -1988,7 +1992,8 @@
     "vietnamesePronunciation": "느억 엡",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_237.png"
   },
   {
     "id": "word.food.da",
@@ -2970,7 +2975,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_239.png"
   },
   {
     "id": "word.food.trung",
@@ -3822,7 +3828,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_245.png"
   },
   {
     "id": "word.food.mi-goi",
@@ -3865,7 +3872,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_247.png"
   },
   {
     "id": "word.food.tom",
@@ -4846,7 +4854,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_258.png"
   },
   {
     "id": "word.food.mi",
@@ -4856,7 +4865,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/food/food_259.png"
   },
   {
     "id": "word.food.nuoc-dung",
