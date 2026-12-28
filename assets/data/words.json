@@ -9559,7 +9559,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_081.png"
   },
   {
     "id": "word.job.dau-bep",
@@ -9569,7 +9570,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_082.png"
   },
   {
     "id": "word.job.thong-dich-vien",
@@ -9601,7 +9603,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_083.png"
   },
   {
     "id": "word.job.cong-nhan-nha-may",
@@ -9611,7 +9614,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_084.png"
   },
   {
     "id": "word.job.nong-dan",
@@ -9621,7 +9625,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_085.png"
   },
   {
     "id": "word.job.ngu-dan",
@@ -9631,7 +9636,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_086.png"
   },
   {
     "id": "word.job.canh-sat",
@@ -9674,7 +9680,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_087.png"
   },
   {
     "id": "word.job.tho-lam-toc",
@@ -9684,7 +9691,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_088.png"
   },
   {
     "id": "word.job.nhan-vien-ve-sinh",
@@ -9694,7 +9702,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_089.png"
   },
   {
     "id": "word.job.nhan-vien-giao-hang",
@@ -9736,7 +9745,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_090.png"
   },
   {
     "id": "word.job.dien-vien",
@@ -9746,7 +9756,8 @@
     "vietnamesePronunciation": "",
     "category": "직업",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/job/job_091.png"
   },
   {
     "id": "word.job.phong-vien",
