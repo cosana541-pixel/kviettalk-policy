@@ -2444,7 +2444,8 @@
     "vietnamesePronunciation": "디엠 돈 딱시",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_081.png"
   },
   {
     "id": "word.transport.tai-xe",
@@ -2454,7 +2455,8 @@
     "vietnamesePronunciation": "따이 쎄",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_082.png"
   },
   {
     "id": "word.transport.gia-cuoc",
@@ -3225,7 +3227,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_083.png"
   },
   {
     "id": "word.transport.mot-chieu",
@@ -3235,7 +3238,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_084.png"
   },
   {
     "id": "word.transport.tuyen-duong",
@@ -3245,7 +3249,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_085.png"
   },
   {
     "id": "word.transport.tram-dung",
@@ -4161,7 +4166,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_089.png"
   },
   {
     "id": "word.transport.so-du",
@@ -4191,7 +4197,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_091.png"
   },
   {
     "id": "word.transport.den-giao-thong",
@@ -4201,7 +4208,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_092.png"
   },
   {
     "id": "word.transport.vach-sang-duong",
@@ -4211,7 +4219,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_093.png"
   },
   {
     "id": "word.transport.xe-khach",
@@ -5593,7 +5602,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_095.png"
   },
   {
     "id": "word.transport.xuong-xe",
@@ -5603,7 +5613,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_096.png"
   },
   {
     "id": "word.transport.ghe-ngoi",
@@ -5613,7 +5624,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_097.png"
   },
   {
     "id": "word.transport.cho-dung",
@@ -5623,7 +5635,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_098.png"
   },
   {
     "id": "word.transport.gia-ve",
@@ -5643,7 +5656,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_099.png"
   },
   {
     "id": "word.transport.thang-cuon",
