@@ -137,8 +137,8 @@ void main() {
     final assetPaths = assetManifest.listAssets().toSet();
 
     expect(words, hasLength(2066));
-    expect(availableWords, hasLength(1481));
-    expect(words.length - availableWords.length, 585);
+    expect(availableWords, hasLength(1494));
+    expect(words.length - availableWords.length, 572);
     final multiCategoryWords = words
         .where((word) => word.categories.length > 1)
         .toList();
