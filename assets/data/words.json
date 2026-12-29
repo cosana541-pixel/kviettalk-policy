@@ -3271,7 +3271,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_086.png"
   },
   {
     "id": "word.transport.khoi-hanh",
@@ -3281,7 +3282,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_087.png"
   },
   {
     "id": "word.transport.den-noi",
@@ -3291,7 +3293,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_088.png"
   },
   {
     "id": "word.transport.muon",
@@ -4187,7 +4190,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_090.png"
   },
   {
     "id": "word.transport.nga-tu",
@@ -5572,7 +5576,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_094.png"
   },
   {
     "id": "word.transport.chuyen-cuoi",
@@ -5798,7 +5803,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_100.png"
   },
   {
     "id": "word.transport.ve-mot-chieu",
@@ -5808,7 +5814,8 @@
     "vietnamesePronunciation": "",
     "category": "교통",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/traffic/traffic_101.png"
   },
   {
     "id": "word.hospital.dang-ky-kham",
