@@ -1634,6 +1634,7 @@
   },
   {
     "id": "word.daily.dem",
+    "imagePath": "assets/images/words/kv22b_night.png",
     "korean": "밤",
     "vietnamese": "Đêm",
     "koreanPronunciation": "밤",
@@ -1674,6 +1675,7 @@
   },
   {
     "id": "word.daily.so-dien-thoai",
+    "imagePath": "assets/images/words/kv22b_phone_number.png",
     "korean": "전화번호",
     "vietnamese": "Số điện thoại",
     "koreanPronunciation": "전화번호",
@@ -1737,6 +1739,7 @@
   },
   {
     "id": "word.daily.troi-nong",
+    "imagePath": "assets/images/words/kv22b_hot_weather.png",
     "korean": "더워요",
     "vietnamese": "Trời nóng",
     "koreanPronunciation": "더워요",
@@ -2713,6 +2716,7 @@
   },
   {
     "id": "word.emergency.xe-cuu-thuong",
+    "imagePath": "assets/images/words/kv22b_ambulance.png",
     "korean": "구급차",
     "vietnamese": "Xe cứu thương",
     "koreanPronunciation": "구급차",
@@ -2895,6 +2899,7 @@
   },
   {
     "id": "word.daily.mat-khau",
+    "imagePath": "assets/images/words/kv22b_password.png",
     "korean": "비밀번호",
     "vietnamese": "Mật khẩu",
     "koreanPronunciation": "비밀번호",
@@ -3333,6 +3338,7 @@
   },
   {
     "id": "word.emergency.tai-nan",
+    "imagePath": "assets/images/words/kv22b_accident.png",
     "korean": "사고",
     "vietnamese": "Tai nạn",
     "koreanPronunciation": "사고",
@@ -3778,6 +3784,7 @@
   },
   {
     "id": "word.daily.rac",
+    "imagePath": "assets/images/words/kv22b_trash.png",
     "korean": "쓰레기",
     "vietnamese": "Rác",
     "koreanPronunciation": "쓰레기",
