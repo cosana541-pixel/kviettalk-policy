@@ -1444,7 +1444,8 @@
     "vietnamese": "Gia đình",
     "koreanPronunciation": "가족",
     "vietnamesePronunciation": "자 딘",
-    "category": "일상"
+    "category": "일상",
+    "imagePath": "assets/images/words/daily_008.png"
   },
   {
     "id": "word.daily.hoc",
