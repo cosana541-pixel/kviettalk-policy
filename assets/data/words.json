@@ -2611,7 +2611,8 @@
     "vietnamesePronunciation": "럽 혹",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_class.png"
   },
   {
     "id": "word.school.bai-tap-ve-nha",
@@ -2662,7 +2663,8 @@
     "vietnamesePronunciation": "꺼우 호이",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_question.png"
   },
   {
     "id": "word.school.cau-tra-loi",
@@ -3617,7 +3619,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_pronunciation.png"
   },
   {
     "id": "word.school.tu-vung",
@@ -6644,7 +6647,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_letter.png"
   },
   {
     "id": "word.post-office.buu-kien",
@@ -11200,7 +11204,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_vietnamese_identity.png"
   },
   {
     "id": "word.basic-conversation.toi-noi-duoc-mot-it-tieng-han",
@@ -12242,7 +12247,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_pharmacy_entry.png"
   },
   {
     "id": "word.place.quay-ngan-hang",
@@ -12497,7 +12503,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv22b_playground_entry.png"
   },
   {
     "id": "word.place.nha-thi-dau",
