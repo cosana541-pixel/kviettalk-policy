@@ -3433,7 +3433,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_lost_passport.png"
   },
   {
     "id": "word.emergency.vi-tri",
@@ -6868,7 +6869,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_shipping_fee.png"
   },
   {
     "id": "word.airport.san-bay",
@@ -8190,7 +8192,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_less_spicy.png"
   },
   {
     "id": "word.restaurant.khong-cho-rau-mui-giup-toi",
@@ -8240,7 +8243,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_table_booked.png"
   },
   {
     "id": "word.restaurant.co-mang-ve-duoc-khong",
@@ -10416,7 +10420,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_tuesday.png"
   },
   {
     "id": "word.date-time.thu-tu",
@@ -10871,7 +10876,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_once.png"
   },
   {
     "id": "word.number.hai-lan",
@@ -10881,7 +10887,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_twice.png"
   },
   {
     "id": "word.number.ba-lan",
@@ -10891,7 +10898,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_three_times.png"
   },
   {
     "id": "word.number.may-lan",
@@ -12729,7 +12737,8 @@
     "vietnamesePronunciation": "",
     "category": "집",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv24_living_room_light.png"
   },
   {
     "id": "word.home.den-tran",
