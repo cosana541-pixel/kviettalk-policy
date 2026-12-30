@@ -1715,7 +1715,8 @@
     "vietnamesePronunciation": "드엉",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_road.png"
   },
   {
     "id": "word.daily.thoi-tiet",
@@ -2828,7 +2829,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_room.png"
   },
   {
     "id": "word.daily.cua",
@@ -3364,7 +3366,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_fire.png"
   },
   {
     "id": "word.emergency.khoi",
@@ -3729,7 +3732,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_calendar.png"
   },
   {
     "id": "word.daily.ghi-chu",
@@ -4609,7 +4613,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_dictionary.png"
   },
   {
     "id": "word.school.dich",
@@ -4816,7 +4821,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_sugar.png"
   },
   {
     "id": "word.food.nuoc-tuong",
@@ -6180,7 +6186,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_pain_relief_patch.png"
   },
   {
     "id": "word.pharmacy.thuoc-nho-mat",
@@ -6590,7 +6597,8 @@
     "vietnamesePronunciation": "",
     "category": "은행",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_queue_ticket.png"
   },
   {
     "id": "word.bank.phi-giao-dich",
@@ -6805,7 +6813,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_airmail.png"
   },
   {
     "id": "word.post-office.duong-bien",
@@ -11532,7 +11541,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_capsule.png"
   },
   {
     "id": "word.pharmacy.vien-thuoc",
@@ -12364,7 +12374,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_vaccination_room.png"
   },
   {
     "id": "word.place.phong-tu-van",
@@ -12432,7 +12443,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_smoking_room.png"
   },
   {
     "id": "word.place.nha-tro-nho",
@@ -12647,7 +12659,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_stationery_shop.png"
   },
   {
     "id": "word.place.tiem-in-an",
@@ -12669,7 +12682,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_photo_studio.png"
   },
   {
     "id": "word.place.van-phong-moi-gioi-bat-dong-san",
@@ -12974,7 +12988,8 @@
     "vietnamesePronunciation": "",
     "category": "집",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv26_fabric_softener.png"
   },
   {
     "id": "word.home.may-hut-bui",
