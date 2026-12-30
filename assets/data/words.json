@@ -3418,7 +3418,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_emergency_119.png"
   },
   {
     "id": "word.emergency.dai-su-quan",
@@ -3798,7 +3799,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_cleaning.png"
   },
   {
     "id": "word.daily.rac",
@@ -6169,7 +6171,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_fever_reducer.png"
   },
   {
     "id": "word.pharmacy.thuoc-mo",
@@ -6552,7 +6555,8 @@
     "vietnamesePronunciation": "",
     "category": "은행",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_cash_deposit.png"
   },
   {
     "id": "word.bank.rut-tien",
@@ -6562,7 +6566,8 @@
     "vietnamesePronunciation": "",
     "category": "은행",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_cash_withdrawal.png"
   },
   {
     "id": "word.bank.chuyen-tien",
@@ -6572,7 +6577,8 @@
     "vietnamesePronunciation": "",
     "category": "은행",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_money_transfer.png"
   },
   {
     "id": "word.bank.lai-suat",
@@ -10565,7 +10571,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_number_one.png"
   },
   {
     "id": "word.number.hai",
@@ -10575,7 +10582,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_number_two.png"
   },
   {
     "id": "word.number.ba",
@@ -10596,7 +10604,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_number_four.png"
   },
   {
     "id": "word.number.nam",
@@ -10617,7 +10626,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_number_six.png"
   },
   {
     "id": "word.number.bay",
@@ -10627,7 +10637,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_number_seven.png"
   },
   {
     "id": "word.number.tam",
@@ -10637,7 +10648,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_number_eight.png"
   },
   {
     "id": "word.number.chin",
@@ -10680,7 +10692,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_thousand.png"
   },
   {
     "id": "word.number.muoi-nghin",
@@ -10690,7 +10703,8 @@
     "vietnamesePronunciation": "",
     "category": "숫자",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_ten_thousand.png"
   },
   {
     "id": "word.number.mot-cai",
@@ -11607,7 +11621,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv29_cough_medicine.png"
   },
   {
     "id": "word.pharmacy.thuoc-da",
