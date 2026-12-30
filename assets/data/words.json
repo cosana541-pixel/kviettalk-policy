@@ -2881,7 +2881,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_battery.png"
   },
   {
     "id": "word.daily.internet",
@@ -3373,7 +3374,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_smoke.png"
   },
   {
     "id": "word.emergency.chay-mau",
@@ -3747,7 +3749,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_alarm_clock.png"
   },
   {
     "id": "word.daily.ao-mua",
@@ -4878,7 +4881,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_vinegar.png"
   },
   {
     "id": "word.food.tieu",
@@ -6186,7 +6190,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_eye_drops.png"
   },
   {
     "id": "word.pharmacy.vitamin",
@@ -6697,7 +6702,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_postage_stamp.png"
   },
   {
     "id": "word.post-office.nguoi-nhan",
@@ -6849,7 +6855,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_fragile.png"
   },
   {
     "id": "word.post-office.ma-theo-doi",
@@ -9907,7 +9914,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_cinema.png"
   },
   {
     "id": "word.place.ben-xe-buyt",
@@ -10481,7 +10489,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_birthday.png"
   },
   {
     "id": "word.date-time.ngay-nghi",
@@ -11885,7 +11894,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_noon.png"
   },
   {
     "id": "word.date-time.nua-dem",
@@ -11895,7 +11905,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_midnight.png"
   },
   {
     "id": "word.basic-conversation.dung-roi",
@@ -12387,7 +12398,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_nursing_room.png"
   },
   {
     "id": "word.place.quay-huong-dan",
@@ -12985,7 +12997,8 @@
     "vietnamesePronunciation": "",
     "category": "집",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_cleaning_rag.png"
   },
   {
     "id": "word.home.choi",
@@ -13032,7 +13045,8 @@
     "vietnamesePronunciation": "",
     "category": "집",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv25_freezer.png"
   },
   {
     "id": "word.home.lo-vi-song",
