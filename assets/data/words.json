@@ -1571,7 +1571,8 @@
     "vietnamesePronunciation": "쭉 믕",
     "category": "인사",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_congratulations.png"
   },
   {
     "id": "word.daily.bay-gio",
@@ -1758,7 +1759,8 @@
     "vietnamesePronunciation": "쩌이 라잉",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_cold_weather.png"
   },
   {
     "id": "word.daily.met",
@@ -1778,7 +1780,8 @@
     "vietnamesePronunciation": "번",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_busy.png"
   },
   {
     "id": "word.daily.nghi-ngoi",
@@ -1788,7 +1791,8 @@
     "vietnamesePronunciation": "응이 응어이",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_taking_a_break.png"
   },
   {
     "id": "word.daily.cho",
@@ -1798,7 +1802,8 @@
     "vietnamesePronunciation": "쩌",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_waiting.png"
   },
   {
     "id": "word.daily.khong-biet",
@@ -2635,7 +2640,8 @@
     "vietnamesePronunciation": "끼 티",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_exam.png"
   },
   {
     "id": "word.school.sach",
@@ -2894,7 +2900,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_internet.png"
   },
   {
     "id": "word.daily.wi-fi",
@@ -3570,7 +3577,8 @@
     "vietnamesePronunciation": "",
     "category": "일",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_phone_call.png"
   },
   {
     "id": "word.work.han-chot",
@@ -3683,7 +3691,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_weekend.png"
   },
   {
     "id": "word.daily.ngay-thuong",
@@ -3842,7 +3851,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_noisy.png"
   },
   {
     "id": "word.food.gao",
@@ -4443,7 +4453,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_lost_and_found.png"
   },
   {
     "id": "word.emergency.the-lien-lac",
@@ -6141,7 +6152,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_cold_medicine.png"
   },
   {
     "id": "word.pharmacy.thuoc-giam-dau",
@@ -6773,7 +6785,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_delivery_tracking.png"
   },
   {
     "id": "word.post-office.can-nang",
@@ -8303,7 +8316,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_request_spoon.png"
   },
   {
     "id": "word.restaurant.cho-toi-xin-dua",
@@ -13454,7 +13468,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv30_group_project.png"
   },
   {
     "id": "word.school.thi-giua-ky",
