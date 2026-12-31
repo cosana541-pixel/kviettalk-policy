@@ -2580,7 +2580,8 @@
     "vietnamesePronunciation": "캇 항",
     "category": "일",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_customer.png"
   },
   {
     "id": "word.work.nghi-phep",
@@ -2758,7 +2759,8 @@
     "vietnamesePronunciation": "소 리엔 락 컨 껍",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_emergency_contact.png"
   },
   {
     "id": "word.greeting.toi-van-khoe",
@@ -6169,7 +6171,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_pain_relief.png"
   },
   {
     "id": "word.pharmacy.thuoc-tieu-hoa",
@@ -6179,7 +6182,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_digestive_medicine.png"
   },
   {
     "id": "word.pharmacy.thuoc-ha-sot",
@@ -6244,7 +6248,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_after_meal.png"
   },
   {
     "id": "word.pharmacy.uong-truoc-bua-an",
@@ -6254,7 +6259,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_before_meal.png"
   },
   {
     "id": "word.pharmacy.truoc-khi-ngu",
@@ -6751,7 +6757,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_recipient.png"
   },
   {
     "id": "word.post-office.nguoi-gui",
@@ -6761,7 +6768,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_sender.png"
   },
   {
     "id": "word.post-office.ma-buu-chinh",
@@ -8253,7 +8261,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_no_cilantro.png"
   },
   {
     "id": "word.restaurant.cho-toi-mot-phan-nay",
@@ -8283,7 +8292,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_table_available.png"
   },
   {
     "id": "word.restaurant.toi-da-dat-ban",
@@ -11375,7 +11385,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_say_again.png"
   },
   {
     "id": "word.basic-conversation.tieng-han-noi-la-gi",
@@ -11405,7 +11416,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_help_please.png"
   },
   {
     "id": "word.basic-conversation.khong-co-van-de-gi",
@@ -12132,7 +12144,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_be_careful.png"
   },
   {
     "id": "word.basic-conversation.dung-lo",
@@ -12172,7 +12185,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_photo_permission.png"
   },
   {
     "id": "word.basic-conversation.toi-ngoi-day-duoc-khong",
@@ -12232,7 +12246,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv32_write_on_paper.png"
   },
   {
     "id": "word.basic-conversation.xin-cho-toi-xem-tren-dien-thoai",
