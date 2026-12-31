@@ -1561,7 +1561,8 @@
     "vietnamesePronunciation": "짜오 믕",
     "category": "인사",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_welcome.png"
   },
   {
     "id": "word.greeting.chuc-mung",
@@ -2724,7 +2725,8 @@
     "vietnamesePronunciation": "짜이 조이",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_fire_alert.png"
   },
   {
     "id": "word.emergency.xe-cuu-thuong",
@@ -2745,7 +2747,8 @@
     "vietnamesePronunciation": "꼬 쫌",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_thief_alert.png"
   },
   {
     "id": "word.emergency.so-lien-lac-khan-cap",
@@ -3405,7 +3408,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_missing_person.png"
   },
   {
     "id": "word.emergency.bao-cao",
@@ -4038,7 +4042,8 @@
     "vietnamesePronunciation": "",
     "category": "음식",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_order_food.png"
   },
   {
     "id": "word.food.quay-thanh-toan",
@@ -4443,7 +4448,8 @@
     "vietnamesePronunciation": "",
     "category": "긴급",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_danger_zone.png"
   },
   {
     "id": "word.emergency.trung-tam-do-that-lac",
@@ -6796,7 +6802,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_parcel_weight.png"
   },
   {
     "id": "word.post-office.hop",
@@ -6849,7 +6856,8 @@
     "vietnamesePronunciation": "",
     "category": "우체국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_sea_mail.png"
   },
   {
     "id": "word.post-office.mat-may-ngay",
@@ -8223,7 +8231,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_no_spice.png"
   },
   {
     "id": "word.restaurant.lam-it-cay-giup-toi",
@@ -8338,7 +8347,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_request_napkin.png"
   },
   {
     "id": "word.restaurant.chung-toi-thanh-toan-rieng",
@@ -8348,7 +8358,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_separate_bills.png"
   },
   {
     "id": "word.restaurant.chung-toi-thanh-toan-chung",
@@ -8378,7 +8389,8 @@
     "vietnamesePronunciation": "",
     "category": "식당",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_feeling_full.png"
   },
   {
     "id": "word.restaurant.cho-toi-mot-it-thoi",
@@ -10002,7 +10014,8 @@
     "vietnamesePronunciation": "",
     "category": "가족",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_parents.png"
   },
   {
     "id": "word.family.bo",
@@ -10312,7 +10325,8 @@
     "vietnamesePronunciation": "",
     "category": "가족",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_neighbors.png"
   },
   {
     "id": "word.family.tre-em",
@@ -13590,7 +13604,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv31_entrance_ceremony.png"
   },
   {
     "id": "word.hospital.khoa-kham-benh",
