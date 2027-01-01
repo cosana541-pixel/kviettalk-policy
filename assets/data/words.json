@@ -2962,7 +2962,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_appointment.png"
   },
   {
     "id": "word.daily.tuyet",
@@ -3681,7 +3682,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_afternoon.png"
   },
   {
     "id": "word.daily.rang-sang",
@@ -3712,7 +3714,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_weekdays.png"
   },
   {
     "id": "word.daily.tuan-nay",
@@ -6276,7 +6279,8 @@
     "vietnamesePronunciation": "",
     "category": "약국",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_before_sleep.png"
   },
   {
     "id": "word.pharmacy.tac-dung-phu",
@@ -6661,7 +6665,8 @@
     "vietnamesePronunciation": "",
     "category": "은행",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_open_account.png"
   },
   {
     "id": "word.bank.toi-muon-rut-tien",
@@ -10511,7 +10516,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_wednesday.png"
   },
   {
     "id": "word.date-time.thu-nam",
@@ -10531,7 +10537,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_friday.png"
   },
   {
     "id": "word.date-time.thu-bay",
@@ -11331,7 +11338,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_country_of_origin.png"
   },
   {
     "id": "word.basic-conversation.toi-la-nguoi-viet-nam",
@@ -11413,7 +11421,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_in_korean.png"
   },
   {
     "id": "word.basic-conversation.tieng-viet-noi-la-gi",
@@ -12250,7 +12259,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_pronunciation_request.png"
   },
   {
     "id": "word.basic-conversation.xin-cho-toi-biet-nghia",
@@ -12292,7 +12302,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_check_again.png"
   },
   {
     "id": "word.basic-conversation.xin-giai-thich-cham-giup-toi",
@@ -12344,7 +12355,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_general_hospital.png"
   },
   {
     "id": "word.place.benh-vien-dai-hoc",
@@ -12541,7 +12553,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_customer_center.png"
   },
   {
     "id": "word.place.phong-hut-thuoc",
@@ -13232,7 +13245,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_school_admin_office.png"
   },
   {
     "id": "word.school.phong-thuc-hanh",
@@ -13593,7 +13607,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv35_tuition.png"
   },
   {
     "id": "word.school.dang-ky-mon-hoc",
