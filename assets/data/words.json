@@ -1511,7 +1511,8 @@
     "vietnamesePronunciation": "짜오 부오이 또이",
     "category": "인사",
     "needsReview": true,
-    "reviewNote": "원어민 최종 검수 권장"
+    "reviewNote": "원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_good_evening.png"
   },
   {
     "id": "word.greeting.hen-gap-lai",
@@ -3693,7 +3694,8 @@
     "vietnamesePronunciation": "",
     "category": "일상",
     "needsReview": true,
-    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "2차 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_dawn.png"
   },
   {
     "id": "word.daily.cuoi-tuan",
@@ -10527,7 +10529,8 @@
     "vietnamesePronunciation": "",
     "category": "시간/날짜",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_thursday.png"
   },
   {
     "id": "word.date-time.thu-sau",
@@ -11432,7 +11435,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_in_vietnamese.png"
   },
   {
     "id": "word.basic-conversation.xin-hay-giup-toi",
@@ -11585,7 +11589,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_where_are_you.png"
   },
   {
     "id": "word.basic-conversation.khi-nao-gap-nhau",
@@ -11595,7 +11600,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_when_to_meet.png"
   },
   {
     "id": "word.basic-conversation.may-gio-roi",
@@ -11615,7 +11621,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_are_you_ok.png"
   },
   {
     "id": "word.basic-conversation.toi-da-san-sang",
@@ -12135,7 +12142,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_lets_go_together.png"
   },
   {
     "id": "word.basic-conversation.toi-se-di-mot-minh",
@@ -12145,7 +12153,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_going_alone.png"
   },
   {
     "id": "word.basic-conversation.ban-di-truoc-di",
@@ -12249,7 +12258,8 @@
     "vietnamesePronunciation": "",
     "category": "기본 회화",
     "needsReview": true,
-    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_learning_vietnamese.png"
   },
   {
     "id": "word.basic-conversation.xin-chi-toi-cach-phat-am",
@@ -12344,7 +12354,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_neighborhood_clinic.png"
   },
   {
     "id": "word.place.benh-vien-da-khoa",
@@ -12439,7 +12450,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_resident_service_desk.png"
   },
   {
     "id": "word.place.phong-tiep-dan-xuat-nhap-canh",
@@ -12450,7 +12462,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_immigration_service_desk.png"
   },
   {
     "id": "word.place.trung-tam-ho-tro-nguoi-nuoc-ngoai",
@@ -12761,7 +12774,8 @@
     "vietnamesePronunciation": "",
     "category": "장소",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_academy_street.png"
   },
   {
     "id": "word.place.nha-sach",
@@ -13257,7 +13271,8 @@
     "vietnamesePronunciation": "",
     "category": "학교",
     "needsReview": true,
-    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장"
+    "reviewNote": "1.4.0 추가 확장 항목: 원어민 최종 검수 권장",
+    "imagePath": "assets/images/words/kv36_practice_room.png"
   },
   {
     "id": "word.school.phong-may-tinh",
